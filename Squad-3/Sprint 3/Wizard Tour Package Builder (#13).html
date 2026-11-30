@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wizard Tour Package Builder</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EAF2F1;--card:#fff;--ink:#0B3B44;--mut:#4F6B70;--line:#C5DAD8;--acc:#D9481F;--onacc:#fff;--sea:#12706B;--soft:#D5EBE8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A1F24;--card:#10303A;--ink:#E6F3F1;--mut:#9DBBBC;--line:#245059;--acc:#FF8359;--onacc:#1A0A05;--sea:#5BD6CA;--soft:#16424C}}
+:root[data-theme="dark"]{--bg:#0A1F24;--card:#10303A;--ink:#E6F3F1;--mut:#9DBBBC;--line:#245059;--acc:#FF8359;--onacc:#1A0A05;--sea:#5BD6CA;--soft:#16424C}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 "Instrument Sans",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+h1,h2{font-family:"Bricolage Grotesque",system-ui,sans-serif;margin:0;line-height:1.1}
+h1{font-size:clamp(28px,6vw,40px);font-weight:800}
+h2{font-size:24px;font-weight:600;margin-bottom:6px}
+.sub{color:var(--mut);margin:6px 0 18px}
+ol{list-style:none;display:flex;margin:0 0 18px;padding:0}
+li{flex:1;text-align:center;font-size:12px;color:var(--mut);position:relative}
+li span{display:block;width:14px;height:14px;border-radius:50%;background:var(--card);border:2px solid var(--line);margin:0 auto 4px;position:relative;z-index:1}
+li:not(:last-child)::after{content:"";position:absolute;top:6px;left:50%;width:100%;height:2px;background:var(--line)}
+li.done span{background:var(--sea);border-color:var(--sea)}li.done::after{background:var(--sea)}
+li.cur span{background:var(--acc);border-color:var(--acc);transform:scale(1.3)}li.cur{color:var(--ink);font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px}
+label.l{display:block;font-weight:600;margin-top:14px}
+.chip,.opt{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:9px 14px;cursor:pointer;text-align:left}
+.chip[aria-pressed="true"],.opt[aria-pressed="true"]{border-color:var(--acc);background:var(--soft);box-shadow:inset 0 0 0 1px var(--acc)}
+.chip small,.opt small{display:block;color:var(--mut);font-size:12px}
+.opt{flex:1 1 240px;padding:16px}.opt b{font-family:"Bricolage Grotesque",sans-serif;font-size:19px}
+.tag{display:inline-block;font-size:11px;font-weight:600;background:var(--sea);color:var(--card);border-radius:6px;padding:1px 6px;margin-left:6px}
+.stp{display:flex;align-items:center;gap:14px;margin:10px 0}
+.stp button{width:42px;height:42px;font-size:22px}
+.stp b{font-size:26px;min-width:2ch;text-align:center}
+input[type=range]{width:100%;accent-color:var(--acc)}
+.big{font:800 30px "Bricolage Grotesque",sans-serif}
+.seg{background:var(--soft);border-radius:10px;padding:12px 14px;margin-top:12px}
+.seg b{color:var(--sea)}
+.note{border-left:3px solid var(--acc);padding:6px 12px;margin:10px 0;color:var(--mut);font-size:14px}
+.nav{display:flex;justify-content:space-between;margin-top:20px;gap:10px}
+.btn{font:600 16px inherit;font-family:inherit;border-radius:10px;padding:11px 20px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.btn.p{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+table{width:100%;border-collapse:collapse}td{padding:8px 0;border-bottom:1px solid var(--line);vertical-align:top}td:first-child{color:var(--mut);width:40%}
+button:focus-visible,input:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+<h1>Susun paket tour kamu</h1>
+<p class="sub">Prototipe wizard Tour Package Builder (issue #13). Rekomendasi memakai hasil mining 120 pemesanan simulasi.</p>
+<ol id="st" aria-label="Langkah"></ol>
+<div class="card" id="app" aria-live="polite"></div>
+</main>
+<script>
+var STEPS=["Trip","Rombongan","Budget","Akomodasi","Layanan","Ringkasan"];
+var DEST=["Bali","Yogyakarta","Labuan Bajo","Lombok","Bromo","Raja Ampat","Bandung","Danau Toba"];
+var HOTEL={"Hostel":93,"Bintang 3":40,"Bintang 4":3,"Bintang 5":0,"Villa":17,"Resort":0};
+var TRANS={"Bus/Shuttle":59,"Kereta":82,"Mobil Private":17,"Pesawat":0,"Bus Pariwisata":0};
+var SEG={
+Hemat:{d:"Hemat dan ringkas: sekitar 3 hari, mengutamakan harga.",h:["Hostel","Bintang 3"],t:["Bus/Shuttle","Kereta"],r:{guide:.46,makan:.48,dok:.37,asu:.43}},
+Menengah:{d:"Menengah: sekitar 4 hari dengan kenyamanan seimbang.",h:["Bintang 3","Bintang 4","Villa"],t:["Mobil Private"],r:{guide:.33,makan:.62,dok:.46,asu:.42}},
+Rombongan:{d:"Rombongan besar: biasanya Private Trip dengan pemandu dan makan.",h:["Bintang 3"],t:["Bus Pariwisata"],r:{guide:.93,makan:.86,dok:.71,asu:.71}},
+Premium:{d:"Premium: sekitar 6 hari, Private Trip dengan layanan lengkap.",h:["Bintang 5","Villa"],t:["Pesawat","Mobil Private"],r:{guide:1,makan:1,dok:.67,asu:.83}}};
+var ADD={guide:"Pemandu wisata",makan:"Makan",tiket:"Tiket objek wisata",dok:"Foto dan video dokumentasi",asu:"Asuransi perjalanan"};
+var S,fk="";
+function init(){S={step:0,trip:"Open Trip",pax:2,dur:3,dest:"Bali",bud:3000000,hotel:null,trans:null,add:null,sent:false}}
+function rp(n){return "Rp"+Math.round(n).toLocaleString("id-ID")}
+function seg(){if(S.pax>=8)return"Rombongan";if(S.bud>=10000000&&S.dur>=5)return"Premium";if(S.bud<3500000)return"Hemat";return"Menengah"}
+function reset(){S.hotel=null;S.trans=null;S.add=null}
+function chips(act,list,cur,rec,pct){return '<div class="row">'+list.map(function(v){return '<button class="chip" data-act="'+act+'" data-v="'+v+'" aria-pressed="'+(cur===v)+'">'+v+(rec&&rec.indexOf(v)>-1?'<span class="tag">Disarankan</span>':'')+(pct?'<small>'+pct[v]+'% pemesan memilih Open Trip</small>':'')+'</button>'}).join("")+'</div>'}
+function warn(){var m=[];if(S.trip==="Open Trip"){if(S.hotel&&HOTEL[S.hotel]<20)m.push(S.hotel+" jarang dipakai di Open Trip ("+HOTEL[S.hotel]+"% pemesannya Open Trip).");if(S.trans&&TRANS[S.trans]<20)m.push(S.trans+" jarang dipakai di Open Trip ("+TRANS[S.trans]+"%).")}return m.length?'<p class="note">'+m.join(" ")+' Pertimbangkan Private Trip.</p>':""}
+function view(){var g=seg(),G=SEG[g],h="";
+if(S.step===0){h='<h2>Pilih jenis trip</h2><p class="sub">Open Trip digabung dengan peserta lain. Private Trip khusus rombonganmu.</p><div class="row"><button class="opt" data-act="trip" data-v="Open Trip" aria-pressed="'+(S.trip==="Open Trip")+'"><b>Open Trip</b><small>Lebih hemat, maksimal 6 orang per pemesanan.</small></button><button class="opt" data-act="trip" data-v="Private Trip" aria-pressed="'+(S.trip==="Private Trip")+'"><b>Private Trip</b><small>Jadwal fleksibel, cocok untuk rombongan dan paket premium.</small></button></div>'}
+if(S.step===1){h='<h2>Berapa orang dan berapa hari?</h2><label class="l">Jumlah peserta</label><div class="stp"><button class="chip" data-act="pax" data-v="-1" aria-label="Kurangi peserta">&minus;</button><b>'+S.pax+'</b><button class="chip" data-act="pax" data-v="1" aria-label="Tambah peserta">+</button></div>'+(S.trip==="Open Trip"?'<p class="note">Open Trip maksimal 6 orang. Lebih dari itu, pilih Private Trip.</p>':'')+'<label class="l">Durasi (hari)</label>'+chips("dur",[2,3,4,5,6,7].map(String),String(S.dur))+'<label class="l">Destinasi</label>'+chips("dest",DEST,S.dest)}
+if(S.step===2){h='<h2>Budget per orang</h2><p class="sub">Total untuk seluruh durasi perjalanan.</p><div class="big" id="bv">'+rp(S.bud)+'</div><input type="range" id="bud" min="1500000" max="25000000" step="250000" value="'+S.bud+'" aria-label="Budget per orang"><div class="seg" id="sg"><b>Segmen kamu: '+g+'.</b> '+G.d+'</div>'}
+if(S.step===3){if(!S.hotel)S.hotel=G.h[0];if(!S.trans)S.trans=G.t[0];h='<h2>Akomodasi dan transportasi</h2><p class="sub">Disarankan untuk segmen '+g+'. Angka menunjukkan seberapa sering pilihan itu muncul di Open Trip.</p><label class="l">Tipe hotel</label>'+chips("hotel",Object.keys(HOTEL),S.hotel,G.h,HOTEL)+'<label class="l">Transportasi</label>'+chips("trans",Object.keys(TRANS),S.trans,G.t,TRANS)+warn()}
+if(S.step===4){if(!S.add){S.add={tiket:true};["guide","makan","dok","asu"].forEach(function(k){S.add[k]=G.r[k]>=.6})}h='<h2>Layanan tambahan</h2><p class="sub">Sudah dicentang sesuai kebiasaan pemesan segmen '+g+'.</p><div class="row" style="flex-direction:column">'+Object.keys(ADD).map(function(k){var p=k==="tiket"?90:Math.round(G.r[k]*100);return '<button class="chip" data-act="add" data-v="'+k+'" aria-pressed="'+!!S.add[k]+'">'+ADD[k]+'<small>'+p+'% pemesan serupa menyertakan ini</small></button>'}).join("")+'</div>'+(S.add.guide&&!S.add.makan?'<p class="note">Paket dengan pemandu biasanya sekaligus menyertakan makan (76%). Ketuk Makan untuk menambahkan.</p>':'')}
+if(S.step===5){var ad=Object.keys(ADD).filter(function(k){return S.add&&S.add[k]}).map(function(k){return ADD[k]}).join(", ")||"Tidak ada";h='<h2>Ringkasan paket</h2><table><tr><td>Jenis trip</td><td>'+S.trip+'</td></tr><tr><td>Tujuan</td><td>'+S.dest+', '+S.dur+' hari</td></tr><tr><td>Peserta</td><td>'+S.pax+' orang</td></tr><tr><td>Segmen</td><td>'+g+'</td></tr><tr><td>Hotel</td><td>'+S.hotel+'</td></tr><tr><td>Transportasi</td><td>'+S.trans+'</td></tr><tr><td>Layanan</td><td>'+ad+'</td></tr><tr><td>Estimasi total</td><td><b>'+rp(S.bud*S.pax)+'</b> ('+rp(S.bud)+' per orang)</td></tr></table>'+warn()+(S.sent?'<p class="note">Pesanan prototipe terkirim. Di versi final, data ini masuk ke tabel tour_packages dan package_items.</p>':'')}
+var last=S.step===5;
+return h+'<div class="nav"><button class="btn" data-act="back"'+(S.step?'':' disabled style="opacity:.4"')+'>Kembali</button>'+(last?'<button class="btn p" data-act="send">Kirim pesanan</button>':'<button class="btn p" data-act="next">Lanjut</button>')+'</div>'}
+function draw(){document.getElementById("st").innerHTML=STEPS.map(function(n,i){return '<li class="'+(i<S.step?"done":i===S.step?"cur":"")+'"><span></span>'+n+'</li>'}).join("");var a=document.getElementById("app");a.innerHTML=view();var b=document.getElementById("bud");if(b)b.addEventListener("input",function(){S.bud=+b.value;reset();document.getElementById("bv").textContent=rp(S.bud);var g=seg();document.getElementById("sg").innerHTML="<b>Segmen kamu: "+g+".</b> "+SEG[g].d});if(fk){var p=fk.split("|"),e=a.querySelector('[data-act="'+p[0]+'"][data-v="'+p[1]+'"]');if(e)e.focus()}fk=""}
+document.getElementById("app").addEventListener("click",function(e){var t=e.target.closest("[data-act]");if(!t||t.disabled)return;var a=t.dataset.act,v=t.dataset.v;fk=a+"|"+v;
+if(a==="trip"){S.trip=v;if(v==="Open Trip"&&S.pax>6)S.pax=6;S.add=null}
+else if(a==="pax"){S.pax=Math.max(1,Math.min(S.trip==="Open Trip"?6:20,S.pax+ +v));reset()}
+else if(a==="dur"){S.dur=+v;reset()}
+else if(a==="dest")S.dest=v;
+else if(a==="hotel")S.hotel=v;
+else if(a==="trans")S.trans=v;
+else if(a==="add")S.add[v]=!S.add[v];
+else if(a==="next"){S.step++;fk=""}
+else if(a==="back"){S.step--;fk=""}
+else if(a==="send"){S.sent=true}
+draw();if(a==="next"||a==="back")window.scrollTo(0,0)});
+init();draw();
+</script>
+</body>
+</html>
