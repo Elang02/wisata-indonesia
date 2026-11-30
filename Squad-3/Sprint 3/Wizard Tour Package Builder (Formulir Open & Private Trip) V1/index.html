@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wizard Tour Package Builder Formulir Open & Private Trip</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen pb-24 lg:pb-12">
+
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-teal-600 text-white flex items-center justify-center">
+          <i data-lucide="compass" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h1 class="font-bold text-slate-900 leading-tight">NusantaraGo</h1>
+          <p class="text-xs text-slate-500">Tour Package Builder</p>
+        </div>
+      </div>
+      <span class="text-xs font-semibold px-3 py-1 rounded-full bg-teal-50 text-teal-700">
+        Open & Private Trip
+      </span>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 pt-6">
+    <div id="stepper" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 mb-6"></div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <section class="lg:col-span-8 bg-white rounded-2xl border border-slate-200 p-5 sm:p-7">
+        <div id="error-box" class="hidden mb-5 p-3.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-700 text-sm flex items-center gap-2"></div>
+        <div id="step-content"></div>
+        <div id="nav-buttons" class="mt-8 pt-5 border-t border-slate-100 flex items-center justify-between gap-3"></div>
+      </section>
+
+      <aside class="hidden lg:block lg:col-span-4 sticky top-24">
+        <div class="bg-white rounded-2xl border border-slate-200 p-6">
+          <div class="flex items-center gap-2 pb-4 border-b border-slate-100">
+            <i data-lucide="receipt" class="w-5 h-5 text-teal-600"></i>
+            <h2 class="font-bold text-slate-900">Ringkasan Paket</h2>
+          </div>
+          <div id="summary-content" class="mt-4"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <div class="lg:hidden fixed bottom-0 inset-x-0 bg-white border-t border-slate-200 px-4 py-3 z-30 shadow-lg">
+    <div class="max-w-6xl mx-auto flex items-center justify-between gap-3">
+      <div>
+        <p class="text-xs text-slate-500">Estimasi Total</p>
+        <p id="mobile-total" class="text-lg font-extrabold text-teal-700">Rp 0</p>
+      </div>
+      <button type="button" onclick="toggleMobileSummary(true)" class="btn-secondary text-sm py-2 px-4">
+        Lihat Rincian
+      </button>
+    </div>
+  </div>
+
+  <div id="mobile-summary-modal" class="hidden fixed inset-0 z-50 bg-slate-900/50 flex items-end lg:hidden">
+    <div class="bg-white w-full rounded-t-3xl p-6 max-h-[80vh] overflow-y-auto fade-in">
+      <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+        <h2 class="font-bold text-slate-900">Ringkasan Paket</h2>
+        <button type="button" onclick="toggleMobileSummary(false)" class="p-1.5 rounded-lg hover:bg-slate-100">
+          <i data-lucide="x" class="w-5 h-5 text-slate-500"></i>
+        </button>
+      </div>
+      <div id="mobile-summary-content" class="mt-4"></div>
+    </div>
+  </div>
+
+  <div id="confirm-modal" class="hidden fixed inset-0 z-50 bg-slate-900/50 flex items-center justify-center p-4">
+    <div class="bg-white w-full max-w-md rounded-2xl p-6 sm:p-7 shadow-xl fade-in">
+      <div class="text-center">
+        <div class="w-14 h-14 rounded-full bg-teal-50 text-teal-600 flex items-center justify-center mx-auto mb-3">
+          <i data-lucide="check-circle-2" class="w-8 h-8"></i>
+        </div>
+        <h2 class="text-xl font-extrabold text-slate-900">Booking Berhasil Dibuat</h2>
+        <p class="text-sm text-slate-500 mt-1">Simpan kode booking berikut untuk konfirmasi.</p>
+        <div class="mt-4 py-2.5 px-4 rounded-xl bg-slate-100 inline-block">
+          <span class="text-xs text-slate-500 block">Kode Booking</span>
+          <span id="booking-code" class="text-xl font-extrabold tracking-wider text-teal-700"></span>
+        </div>
+      </div>
+
+      <div id="confirm-details" class="mt-5 p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm space-y-2"></div>
+
+      <div class="mt-6 flex flex-col sm:flex-row gap-2.5">
+        <button id="copy-btn" type="button" onclick="copySummary()" class="btn-primary flex-1 justify-center">
+          <i data-lucide="copy" class="w-4 h-4"></i>
+          <span>Salin Ringkasan</span>
+        </button>
+        <button type="button" onclick="resetForm()" class="btn-secondary flex-1 justify-center">
+          <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+          <span>Buat Baru</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
