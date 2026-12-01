@@ -1,0 +1,24 @@
+step,affected_rows,action,reason
+Normalize partner_type,7,trim whitespace and lowercase,Menyamakan format kategori agar konsisten.
+Normalize ktp_document_status,7,trim whitespace and lowercase,Menyamakan format kategori agar konsisten.
+Normalize nib_document_status,7,trim whitespace and lowercase,Menyamakan format kategori agar konsisten.
+Normalize sk_document_status,8,trim whitespace and lowercase,Menyamakan format kategori agar konsisten.
+Normalize duplicate_location_status,7,trim whitespace and lowercase,Menyamakan format kategori agar konsisten.
+Normalize curation_decision,7,trim whitespace and lowercase,Menyamakan format kategori agar konsisten.
+Validate distance,3,replace negative/sentinel distances with missing,Jarak tidak boleh negatif; nilai 999999 merupakan sentinel tidak realistis dan akan mengganggu skala analisis.
+Remove exact duplicate rows,4,drop_duplicates,Mencegah satu pengajuan identik dihitung lebih dari sekali.
+Remove duplicate submission_id,0,keep first occurrence,Satu ID harus merepresentasikan satu pengajuan.
+Validate partner_type,0,replace unknown categories with missing,Menjaga kategori tetap sesuai kamus data.
+Validate ktp_document_status,0,replace unknown categories with missing,Menjaga kategori tetap sesuai kamus data.
+Validate nib_document_status,0,replace unknown categories with missing,Menjaga kategori tetap sesuai kamus data.
+Validate sk_document_status,0,replace unknown categories with missing,Menjaga kategori tetap sesuai kamus data.
+Validate duplicate_location_status,0,replace unknown categories with missing,Menjaga kategori tetap sesuai kamus data.
+Validate curation_decision,0,replace unknown categories with missing,Menjaga kategori tetap sesuai kamus data.
+Impute partner_type,3,fill missing with mode: attraction,Mengisi kategori kosong agar baris dapat dianalisis; dicatat sebagai keputusan preprocessing.
+Impute ktp_document_status,6,fill missing with mode: uploaded,Mengisi kategori kosong agar baris dapat dianalisis; dicatat sebagai keputusan preprocessing.
+Impute nib_document_status,7,fill missing with mode: uploaded,Mengisi kategori kosong agar baris dapat dianalisis; dicatat sebagai keputusan preprocessing.
+Impute sk_document_status,6,fill missing with mode: uploaded,Mengisi kategori kosong agar baris dapat dianalisis; dicatat sebagai keputusan preprocessing.
+Impute duplicate_location_status,4,fill missing with mode: no_potential_duplicate,Mengisi kategori kosong agar baris dapat dianalisis; dicatat sebagai keputusan preprocessing.
+Impute curation_decision,3,fill missing with mode: revision,Mengisi kategori kosong agar baris dapat dianalisis; dicatat sebagai keputusan preprocessing.
+Impute distance,9,fill missing with median: 1071.3,Median lebih tahan terhadap nilai ekstrem dibanding rata-rata.
+Recalculate duplicate status,3,derive from distance <= 500 m,Status duplikasi harus konsisten dengan ambang Haversine 500 meter.
