@@ -1,0 +1,16 @@
+[
+  {
+    "id": "S1",
+    "jika_skor_minimal": 0.5,
+    "maka": "PRIORITAS",
+    "tampilan": "Tampilkan di atas (urut skor lalu rating) dan sertakan paket tur terkait",
+    "alasan": "Pada data uji sekitar 77% destinasi dengan skor >= 0,5 benar-benar layak"
+  },
+  {
+    "id": "S2",
+    "jika_skor_minimal": 0.0,
+    "maka": "TIDAK_DITONJOLKAN",
+    "tampilan": "Urutkan di bawah, tanpa promosi paket",
+    "alasan": "Pada data uji hanya sekitar 31% destinasi dengan skor < 0,5 yang benar-benar layak"
+  }
+]
