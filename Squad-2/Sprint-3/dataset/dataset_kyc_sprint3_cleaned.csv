@@ -1,0 +1,121 @@
+pengajuan_id,partner_type,wilayah,kanal_pengajuan,ktp_diunggah,nib_diunggah,sk_pokdarwis_diunggah,izin_operasional_diunggah,dokumen_lengkap,jumlah_dokumen_kurang,waktu_kurasi_jam,keputusan,nib_diperlukan,sk_pokdarwis_diperlukan,ktp_lolos_periksa,nib_lolos_periksa,sk_pokdarwis_lolos_periksa,izin_operasional_lolos_periksa,dokumen_valid,alasan_penolakan
+KYC-001,tour_agent,Jawa,portal_web,ya,ya,tidak,tidak,tidak,1,15.6,DITOLAK,ya,tidak,ya,ya,tidak_berlaku,belum_diunggah,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-002,attraction,Jawa,mobile_app,ya,ya,tidak,ya,ya,0,6.5,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-003,attraction,Jawa,datang_langsung,ya,ya,tidak,ya,tidak,1,18.9,DITOLAK,tidak,ya,ya,tidak_berlaku,belum_diunggah,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-004,attraction,Sumatera,mobile_app,ya,tidak,ya,ya,ya,0,2.4,DISETUJUI,tidak,ya,ya,tidak_berlaku,ya,ya,ya,tidak_ada
+KYC-005,attraction,Jawa,portal_web,ya,tidak,ya,ya,tidak,1,15.9,DITOLAK,ya,ya,ya,belum_diunggah,tidak,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-006,attraction,Kalimantan,portal_web,ya,tidak,ya,ya,ya,0,5.0,DISETUJUI,tidak,tidak,ya,tidak_berlaku,tidak_berlaku,ya,ya,tidak_ada
+KYC-007,attraction,Jawa,portal_web,ya,ya,tidak,ya,tidak,1,9.3,DITOLAK,tidak,ya,ya,tidak_berlaku,belum_diunggah,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-008,attraction,Jawa,mobile_app,ya,tidak,tidak,ya,tidak,1,11.6,DITOLAK,tidak,ya,ya,tidak_berlaku,belum_diunggah,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-009,attraction,Jawa,portal_web,ya,tidak,ya,ya,tidak,1,11.7,DITOLAK,ya,ya,ya,belum_diunggah,ya,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-010,attraction,Kalimantan,mobile_app,ya,ya,ya,ya,ya,0,6.7,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-011,transport,Jawa,portal_web,ya,tidak,tidak,ya,tidak,1,19.9,DITOLAK,ya,tidak,ya,belum_diunggah,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-012,accommodation,Sumatera,portal_web,ya,ya,tidak,ya,ya,0,6.5,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-013,transport,Bali-Nusa Tenggara,portal_web,ya,ya,tidak,ya,ya,0,4.4,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-014,tour_agent,Jawa,portal_web,ya,ya,tidak,tidak,tidak,1,14.2,DITOLAK,ya,tidak,ya,ya,tidak_berlaku,belum_diunggah,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-015,attraction,Jawa,portal_web,ya,ya,ya,ya,ya,0,12.5,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-016,attraction,Kalimantan,portal_web,ya,tidak,ya,ya,tidak,1,11.5,DITOLAK,ya,ya,ya,belum_diunggah,ya,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-017,attraction,Jawa,portal_web,ya,tidak,ya,tidak,tidak,2,18.7,DITOLAK,ya,tidak,ya,belum_diunggah,tidak_berlaku,belum_diunggah,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-018,attraction,Jawa,portal_web,ya,ya,tidak,ya,ya,0,9.8,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-019,transport,Sulawesi,datang_langsung,tidak,ya,ya,ya,tidak,1,13.6,DITOLAK,ya,tidak,belum_diunggah,ya,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-020,attraction,Sulawesi,portal_web,ya,tidak,tidak,ya,tidak,2,28.2,DITOLAK,ya,ya,ya,belum_diunggah,belum_diunggah,tidak,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-021,transport,Sumatera,portal_web,ya,ya,tidak,ya,ya,0,7.3,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-022,tour_agent,Kalimantan,portal_web,ya,tidak,ya,ya,tidak,1,17.5,DITOLAK,ya,tidak,ya,belum_diunggah,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-023,tour_agent,Bali-Nusa Tenggara,portal_web,ya,ya,tidak,ya,ya,0,4.4,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-024,transport,Maluku-Papua,portal_web,ya,ya,tidak,tidak,tidak,1,14.3,DITOLAK,ya,tidak,ya,ya,tidak_berlaku,belum_diunggah,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-025,accommodation,Kalimantan,mobile_app,tidak,ya,ya,ya,tidak,1,13.7,DITOLAK,ya,tidak,belum_diunggah,ya,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-026,attraction,Sumatera,portal_web,ya,tidak,ya,ya,tidak,1,11.0,DITOLAK,ya,ya,ya,belum_diunggah,ya,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-027,accommodation,Jawa,portal_web,ya,ya,tidak,ya,ya,0,3.4,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-028,attraction,Bali-Nusa Tenggara,datang_langsung,ya,tidak,ya,ya,tidak,1,17.4,DITOLAK,ya,tidak,ya,belum_diunggah,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-029,accommodation,Bali-Nusa Tenggara,datang_langsung,ya,ya,ya,ya,ya,0,6.2,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-030,transport,Maluku-Papua,mobile_app,ya,ya,tidak,ya,ya,0,8.4,DITOLAK,ya,tidak,tidak,ya,tidak_berlaku,ya,tidak,dokumen_wajib_tidak_valid
+KYC-031,attraction,Sulawesi,portal_web,ya,tidak,ya,ya,ya,0,11.0,DITOLAK,tidak,tidak,tidak,tidak_berlaku,tidak_berlaku,ya,tidak,dokumen_wajib_tidak_valid
+KYC-032,attraction,Jawa,datang_langsung,tidak,ya,ya,ya,tidak,1,20.0,DITOLAK,tidak,tidak,belum_diunggah,tidak_berlaku,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-033,transport,Jawa,datang_langsung,ya,ya,tidak,ya,ya,0,10.4,DITOLAK,ya,tidak,tidak,ya,tidak_berlaku,tidak,tidak,dokumen_wajib_tidak_valid
+KYC-034,attraction,Kalimantan,portal_web,tidak,tidak,ya,ya,tidak,2,17.5,DITOLAK,ya,tidak,belum_diunggah,belum_diunggah,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-035,accommodation,Jawa,portal_web,ya,ya,tidak,ya,ya,0,12.7,DITOLAK,ya,tidak,ya,tidak,tidak_berlaku,tidak,tidak,dokumen_wajib_tidak_valid
+KYC-036,transport,Kalimantan,datang_langsung,ya,ya,tidak,ya,ya,0,15.3,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-037,accommodation,Sumatera,portal_web,ya,ya,tidak,ya,ya,0,8.5,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-038,accommodation,Sulawesi,mobile_app,ya,ya,ya,ya,ya,0,10.8,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-039,tour_agent,Sumatera,portal_web,ya,ya,ya,ya,ya,0,4.2,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-040,attraction,Maluku-Papua,portal_web,ya,ya,tidak,ya,ya,0,4.2,DISETUJUI,tidak,tidak,ya,tidak_berlaku,tidak_berlaku,ya,ya,tidak_ada
+KYC-041,tour_agent,Maluku-Papua,datang_langsung,ya,ya,tidak,ya,ya,0,13.2,DITOLAK,ya,tidak,tidak,ya,tidak_berlaku,ya,tidak,dokumen_wajib_tidak_valid
+KYC-042,attraction,Sumatera,mobile_app,ya,tidak,ya,ya,ya,0,7.6,DISETUJUI,tidak,tidak,ya,tidak_berlaku,tidak_berlaku,ya,ya,tidak_ada
+KYC-043,tour_agent,Jawa,portal_web,ya,ya,ya,ya,ya,0,13.7,DITOLAK,ya,tidak,ya,ya,tidak_berlaku,tidak,tidak,dokumen_wajib_tidak_valid
+KYC-044,tour_agent,Kalimantan,datang_langsung,ya,ya,ya,ya,ya,0,6.7,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-045,tour_agent,Kalimantan,portal_web,ya,ya,ya,ya,ya,0,8.5,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-046,tour_agent,Jawa,mobile_app,ya,ya,tidak,ya,ya,0,8.0,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-047,attraction,Jawa,portal_web,ya,tidak,ya,ya,tidak,1,25.9,DITOLAK,ya,tidak,tidak,belum_diunggah,tidak_berlaku,tidak,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-048,transport,Jawa,mobile_app,ya,ya,tidak,tidak,tidak,1,18.1,DITOLAK,ya,tidak,ya,ya,tidak_berlaku,belum_diunggah,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-049,attraction,Kalimantan,mobile_app,ya,tidak,tidak,ya,tidak,1,10.3,DITOLAK,tidak,ya,ya,tidak_berlaku,belum_diunggah,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-050,attraction,Jawa,portal_web,ya,tidak,ya,ya,tidak,1,13.4,DITOLAK,ya,tidak,ya,belum_diunggah,tidak_berlaku,tidak,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-051,attraction,Sulawesi,datang_langsung,ya,ya,tidak,ya,tidak,1,19.2,DITOLAK,ya,ya,ya,ya,belum_diunggah,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-052,accommodation,Sulawesi,portal_web,tidak,ya,tidak,ya,tidak,1,20.4,DITOLAK,ya,tidak,belum_diunggah,ya,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-053,attraction,Sulawesi,portal_web,ya,tidak,ya,ya,ya,0,4.4,DISETUJUI,tidak,ya,ya,tidak_berlaku,ya,ya,ya,tidak_ada
+KYC-054,tour_agent,Sumatera,portal_web,ya,tidak,ya,ya,tidak,1,9.9,DITOLAK,ya,tidak,ya,belum_diunggah,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-055,accommodation,Jawa,portal_web,tidak,ya,tidak,ya,tidak,1,18.8,DITOLAK,ya,tidak,belum_diunggah,tidak,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-056,attraction,Jawa,mobile_app,ya,tidak,ya,ya,ya,0,11.8,DISETUJUI,tidak,ya,ya,tidak_berlaku,ya,ya,ya,tidak_ada
+KYC-057,accommodation,Jawa,portal_web,ya,ya,ya,ya,ya,0,18.2,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-058,transport,Sumatera,portal_web,ya,ya,ya,ya,ya,0,9.6,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-059,transport,Sumatera,mobile_app,ya,tidak,tidak,ya,tidak,1,13.1,DITOLAK,ya,tidak,ya,belum_diunggah,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-060,transport,Sumatera,mobile_app,ya,ya,tidak,ya,ya,0,4.7,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-061,transport,Jawa,mobile_app,ya,ya,ya,ya,ya,0,7.4,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-062,tour_agent,Sumatera,mobile_app,tidak,ya,ya,ya,tidak,1,17.4,DITOLAK,ya,tidak,belum_diunggah,tidak,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-063,attraction,Sumatera,mobile_app,ya,ya,ya,ya,ya,0,8.4,DITOLAK,ya,tidak,ya,tidak,tidak_berlaku,ya,tidak,dokumen_wajib_tidak_valid
+KYC-064,accommodation,Bali-Nusa Tenggara,portal_web,ya,ya,tidak,ya,ya,0,24.6,DITOLAK,ya,tidak,ya,tidak,tidak_berlaku,ya,tidak,dokumen_wajib_tidak_valid
+KYC-065,accommodation,Sumatera,portal_web,ya,ya,tidak,tidak,tidak,1,25.0,DITOLAK,ya,tidak,ya,ya,tidak_berlaku,belum_diunggah,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-066,attraction,Jawa,portal_web,tidak,tidak,ya,tidak,tidak,3,34.0,DITOLAK,ya,tidak,belum_diunggah,belum_diunggah,tidak_berlaku,belum_diunggah,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-067,attraction,Sulawesi,portal_web,ya,tidak,ya,ya,tidak,1,11.7,DITOLAK,ya,ya,ya,belum_diunggah,ya,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-068,accommodation,Bali-Nusa Tenggara,portal_web,ya,ya,tidak,ya,ya,0,11.3,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-069,attraction,Maluku-Papua,portal_web,ya,tidak,ya,ya,tidak,1,17.2,DITOLAK,ya,tidak,ya,belum_diunggah,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-070,accommodation,Jawa,portal_web,tidak,ya,tidak,ya,tidak,1,16.2,DITOLAK,ya,tidak,belum_diunggah,ya,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-071,attraction,Sumatera,mobile_app,ya,tidak,tidak,ya,tidak,1,20.8,DITOLAK,ya,tidak,ya,belum_diunggah,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-072,attraction,Sulawesi,datang_langsung,ya,tidak,ya,tidak,tidak,2,24.2,DITOLAK,ya,ya,ya,belum_diunggah,ya,belum_diunggah,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-073,attraction,Sulawesi,portal_web,tidak,tidak,tidak,ya,tidak,2,24.7,DITOLAK,tidak,ya,belum_diunggah,tidak_berlaku,belum_diunggah,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-074,tour_agent,Jawa,mobile_app,ya,ya,tidak,ya,ya,0,10.2,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-075,accommodation,Jawa,mobile_app,ya,ya,tidak,ya,ya,0,12.8,DITOLAK,ya,tidak,ya,tidak,tidak_berlaku,ya,tidak,dokumen_wajib_tidak_valid
+KYC-076,tour_agent,Bali-Nusa Tenggara,datang_langsung,ya,ya,tidak,ya,ya,0,3.0,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-077,tour_agent,Maluku-Papua,portal_web,ya,ya,tidak,ya,ya,0,7.7,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-078,transport,Jawa,portal_web,ya,tidak,tidak,ya,tidak,1,12.6,DITOLAK,ya,tidak,ya,belum_diunggah,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-079,transport,Jawa,mobile_app,ya,ya,tidak,ya,ya,0,3.9,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-080,attraction,Jawa,datang_langsung,ya,ya,tidak,ya,tidak,1,24.1,DITOLAK,tidak,ya,ya,tidak_berlaku,belum_diunggah,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-081,attraction,Sulawesi,portal_web,ya,ya,ya,ya,ya,0,17.5,DISETUJUI,tidak,tidak,ya,tidak_berlaku,tidak_berlaku,ya,ya,tidak_ada
+KYC-082,attraction,Jawa,portal_web,ya,tidak,ya,tidak,tidak,2,28.6,DITOLAK,ya,tidak,ya,belum_diunggah,tidak_berlaku,belum_diunggah,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-083,attraction,Sumatera,mobile_app,ya,ya,ya,ya,ya,0,12.4,DITOLAK,tidak,tidak,ya,tidak_berlaku,tidak_berlaku,tidak,tidak,dokumen_wajib_tidak_valid
+KYC-084,tour_agent,Kalimantan,mobile_app,ya,ya,tidak,tidak,tidak,1,21.5,DITOLAK,ya,tidak,ya,ya,tidak_berlaku,belum_diunggah,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-085,tour_agent,Kalimantan,portal_web,ya,ya,ya,ya,ya,0,7.4,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-086,attraction,Sulawesi,portal_web,ya,tidak,ya,ya,tidak,1,15.2,DITOLAK,ya,ya,ya,belum_diunggah,ya,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-087,accommodation,Maluku-Papua,datang_langsung,ya,ya,tidak,ya,ya,0,4.3,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-088,accommodation,Bali-Nusa Tenggara,portal_web,ya,ya,tidak,ya,ya,0,9.0,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-089,accommodation,Bali-Nusa Tenggara,portal_web,ya,ya,tidak,ya,ya,0,11.6,DITOLAK,ya,tidak,ya,tidak,tidak_berlaku,ya,tidak,dokumen_wajib_tidak_valid
+KYC-090,accommodation,Kalimantan,datang_langsung,ya,ya,ya,ya,ya,0,3.9,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-091,transport,Jawa,portal_web,ya,tidak,tidak,ya,tidak,1,14.2,DITOLAK,ya,tidak,ya,belum_diunggah,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-092,attraction,Jawa,mobile_app,ya,tidak,ya,ya,ya,0,7.1,DISETUJUI,tidak,tidak,ya,tidak_berlaku,tidak_berlaku,ya,ya,tidak_ada
+KYC-093,attraction,Sumatera,portal_web,ya,ya,ya,ya,ya,0,18.2,DISETUJUI,ya,ya,ya,ya,ya,ya,ya,tidak_ada
+KYC-094,attraction,Jawa,portal_web,ya,tidak,ya,ya,tidak,1,18.6,DITOLAK,ya,tidak,ya,belum_diunggah,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-095,attraction,Jawa,mobile_app,ya,tidak,ya,ya,tidak,1,14.4,DITOLAK,ya,tidak,ya,belum_diunggah,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-096,accommodation,Bali-Nusa Tenggara,portal_web,ya,tidak,ya,ya,tidak,1,15.4,DITOLAK,ya,tidak,ya,belum_diunggah,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-097,transport,Jawa,portal_web,ya,ya,ya,ya,ya,0,7.6,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-098,tour_agent,Jawa,mobile_app,ya,ya,tidak,ya,ya,0,6.7,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-099,attraction,Sumatera,portal_web,ya,tidak,ya,ya,tidak,1,11.3,DITOLAK,ya,tidak,ya,belum_diunggah,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-100,attraction,Kalimantan,mobile_app,ya,tidak,ya,ya,ya,0,6.9,DISETUJUI,tidak,ya,ya,tidak_berlaku,ya,ya,ya,tidak_ada
+KYC-101,accommodation,Bali-Nusa Tenggara,mobile_app,tidak,ya,tidak,ya,tidak,1,12.1,DITOLAK,ya,tidak,belum_diunggah,ya,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-102,attraction,Sulawesi,mobile_app,ya,tidak,tidak,ya,ya,0,4.0,DISETUJUI,tidak,tidak,ya,tidak_berlaku,tidak_berlaku,ya,ya,tidak_ada
+KYC-103,transport,Sulawesi,portal_web,ya,ya,tidak,ya,ya,0,9.5,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-104,tour_agent,Jawa,mobile_app,ya,ya,tidak,ya,ya,0,9.0,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-105,attraction,Jawa,portal_web,ya,tidak,ya,ya,ya,0,3.0,DISETUJUI,tidak,ya,ya,tidak_berlaku,ya,ya,ya,tidak_ada
+KYC-106,tour_agent,Jawa,mobile_app,ya,ya,ya,ya,ya,0,6.9,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-107,attraction,Jawa,portal_web,ya,ya,ya,ya,ya,0,12.2,DISETUJUI,ya,ya,ya,ya,ya,ya,ya,tidak_ada
+KYC-108,attraction,Bali-Nusa Tenggara,portal_web,ya,tidak,tidak,ya,tidak,1,19.5,DITOLAK,ya,tidak,ya,belum_diunggah,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-109,attraction,Jawa,portal_web,ya,tidak,tidak,tidak,tidak,2,26.3,DITOLAK,ya,tidak,ya,belum_diunggah,tidak_berlaku,belum_diunggah,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-110,attraction,Jawa,portal_web,ya,ya,ya,ya,ya,0,11.5,DITOLAK,tidak,ya,ya,tidak_berlaku,tidak,ya,tidak,dokumen_wajib_tidak_valid
+KYC-111,accommodation,Sulawesi,mobile_app,ya,ya,ya,ya,ya,0,4.8,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-112,accommodation,Sulawesi,portal_web,tidak,ya,tidak,ya,tidak,1,11.3,DITOLAK,ya,tidak,belum_diunggah,ya,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-113,attraction,Jawa,portal_web,ya,ya,ya,ya,ya,0,8.8,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-114,transport,Sumatera,portal_web,ya,ya,tidak,tidak,tidak,1,15.9,DITOLAK,ya,tidak,ya,ya,tidak_berlaku,belum_diunggah,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-115,attraction,Sumatera,portal_web,ya,ya,tidak,ya,ya,0,14.1,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-116,tour_agent,Sumatera,portal_web,ya,ya,tidak,ya,ya,0,12.8,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-117,attraction,Jawa,mobile_app,ya,tidak,ya,tidak,tidak,1,13.9,DITOLAK,tidak,tidak,ya,tidak_berlaku,tidak_berlaku,belum_diunggah,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-118,transport,Kalimantan,portal_web,ya,tidak,tidak,ya,tidak,1,11.0,DITOLAK,ya,tidak,ya,belum_diunggah,tidak_berlaku,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
+KYC-119,accommodation,Kalimantan,mobile_app,ya,ya,tidak,ya,ya,0,6.3,DISETUJUI,ya,tidak,ya,ya,tidak_berlaku,ya,ya,tidak_ada
+KYC-120,attraction,Jawa,portal_web,ya,ya,tidak,ya,tidak,1,15.2,DITOLAK,ya,ya,ya,ya,belum_diunggah,ya,belum_lengkap,dokumen_wajib_tidak_lengkap
