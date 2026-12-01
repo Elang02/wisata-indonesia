@@ -1,0 +1,196 @@
+id,nama,rating,jumlah_ulasan,harga_tiket,label,bagian,skor,prediksi
+D148,Taman Nasional Tanjung Puting,4.7,125.0,36000.0,0,latih,0.667,1
+D100,Kota Tua Jakarta,4.2,4944.0,99000.0,1,latih,1.0,1
+D183,Gedung Sate,4.0,30.0,11000.0,1,latih,0.333,0
+D005,Pantai Tanah Kuning,4.5,123.0,46000.0,1,latih,0.667,1
+D173,Situ Patenggang,4.5,1184.0,57000.0,1,latih,1.0,1
+D034,Pulau Kakaban,3.8,190.0,18000.0,0,latih,0.333,0
+D187,Siring Sungai Martapura,3.3,148.0,7000.0,1,latih,0.333,0
+D178,Gunung Bukit Raya,3.9,157.0,10000.0,0,latih,0.0,0
+D122,Pasar Gede,3.9,186.0,11000.0,0,latih,0.0,0
+D114,Dermaga Putih,4.2,484.0,10000.0,0,latih,0.667,1
+D103,Waduk Gunung Rowo,3.9,119.0,10000.0,0,latih,0.0,0
+D095,Monumen Pancasila Sakti,4.3,980.0,59000.0,1,latih,1.0,1
+D130,Argotelo,4.4,403.0,10000.0,0,latih,0.333,0
+D124,Bukit Cinta,4.4,6550.0,89000.0,1,latih,1.0,1
+D063,Saung Angklung Udjo,4.7,1222.0,47000.0,1,latih,1.0,1
+D097,Istana Kuning,3.9,20.0,7000.0,0,latih,0.333,0
+D117,Museum Balanga,4.5,403.0,0.0,1,latih,1.0,1
+D137,Pantjoran PIK,4.7,1100.0,31000.0,1,latih,1.0,1
+D184,Sea World Ancol,4.5,824.0,73000.0,0,latih,0.667,1
+D190,Pantai Tarimbang,4.5,230.0,9000.0,1,latih,0.667,1
+D016,Taman Nasional Danau Sentarum,3.7,22.0,0.0,0,latih,0.0,0
+D094,Air Panas Malanage,4.4,39.0,3000.0,0,latih,0.0,0
+D003,Pantai Batu Lamampu,4.0,21.0,8000.0,0,latih,0.333,0
+D083,Taman Literasi Martha Tiahahu,4.4,3169.0,20000.0,0,latih,0.333,0
+D035,Gunung Papandayan,4.6,224.0,17000.0,0,latih,0.667,1
+D096,Pantai Amal,4.3,2351.0,53000.0,1,latih,1.0,1
+D029,Pantai Pangandaran,4.4,110.0,0.0,0,latih,0.333,0
+D188,Bukit Bangkirai,4.2,45.0,9000.0,1,latih,0.333,0
+D152,Pantai Pasir Panjang,3.8,205.0,15000.0,1,latih,0.333,0
+D009,Taman Legenda Keong Emas,4.4,10313.0,42000.0,1,latih,1.0,1
+D112,Keraton Kasepuhan,4.1,142.0,55000.0,1,latih,1.0,1
+D050,Museum Kayu Sampit,3.8,56.0,0.0,0,latih,0.333,0
+D193,Gua Lie Madira,4.2,247.0,28000.0,1,latih,1.0,1
+D031,Taman Mini Indonesia Indah (TMII),4.6,57.0,0.0,0,latih,0.333,0
+D023,Taman Air Sunyaragi,4.4,46.0,1000.0,0,latih,0.0,0
+D102,Telaga Silating,3.6,29.0,0.0,0,latih,0.0,0
+D061,Pantai Watotena (Adonara),4.3,399.0,0.0,1,latih,1.0,1
+D149,Omah Lawang Ombo Lasem,4.2,126.0,19000.0,1,latih,0.667,1
+D125,Waterfront City Marina Labuan Bajo,4.4,41.0,13000.0,0,latih,0.0,0
+D179,Alun-alun Pancasila,3.7,19.0,17000.0,1,latih,0.667,1
+D158,Gunung Meja,4.4,253.0,0.0,1,latih,0.667,1
+D115,Batu Bolong,4.4,294.0,0.0,1,latih,0.667,1
+D197,Pasar Terapung Muara Kuin,4.3,120.0,3000.0,1,latih,0.667,1
+D038,Pulau Kembang,4.3,68.0,0.0,1,latih,0.667,1
+D020,Museum Mulawarman,4.0,51.0,11000.0,0,latih,0.0,0
+D074,Taman Nasional Kutai,3.7,47.0,10000.0,1,latih,0.333,0
+D126,Pantai Oetune,4.6,291.0,0.0,1,latih,1.0,1
+D131,Petak Sembilan,4.5,2064.0,36000.0,1,latih,1.0,1
+D180,Museum Pengkhianatan PKI,4.3,104.0,0.0,1,latih,0.667,1
+D036,Green Canyon,3.9,60.0,7000.0,1,latih,0.333,0
+D136,MUSEUM BASOEKI ABDULLAH,4.7,4751.0,20000.0,1,latih,1.0,1
+D017,Taman Cattleya,4.4,697.5,78000.0,1,latih,0.667,1
+D111,Desa Wisata Candirejo,4.5,2649.0,15000.0,1,latih,0.333,0
+D176,Air Terjun Haratai,4.6,866.0,72000.0,1,latih,0.667,1
+D021,Pantai Kalala,4.1,93.0,9000.0,0,latih,0.333,0
+D064,Kampung Adat Tarung,3.7,10.0,7000.0,0,latih,0.333,0
+D171,Rumah Radakng,4.3,27.0,7000.0,0,latih,0.333,0
+D045,Museum Sejarah Jakarta (Museum Fatahillah),4.3,21.0,39000.0,1,latih,1.0,1
+D165,Bukit Kelam,4.5,4494.0,41000.0,1,latih,1.0,1
+D189,Buperta Cibubur,4.5,262.0,132000.0,1,latih,0.667,1
+D192,Taka Makassar,4.1,95.0,21000.0,0,latih,0.667,1
+D078,Kampung Adat Wajo,3.9,75.0,12000.0,0,latih,0.333,0
+D134,Pulau Derawan,4.9,114.0,0.0,1,latih,1.0,1
+D181,Pantai Maimol,4.9,1056.0,16000.0,1,latih,1.0,1
+D033,Gunung Gede Pangrango,4.1,152.0,15000.0,1,latih,0.667,1
+D127,Pantai Baliana,4.3,1251.0,27000.0,1,latih,1.0,1
+D075,Pulau Lemukutan,4.9,113.0,29000.0,1,latih,0.667,1
+D028,Hutan Mangrove PIK,4.6,391.0,31000.0,1,latih,0.667,1
+D085,Vihara Dharma Bhakti,4.6,11404.0,64000.0,1,latih,1.0,1
+D159,Taman Langsat,4.1,89.0,1000.0,0,latih,0.667,1
+D196,Pulau Sangalaki,4.0,73.0,9000.0,0,latih,0.0,0
+D044,Kebun Raya Bogor,3.9,98.0,4000.0,0,latih,0.0,0
+D116,Pantai Logending,3.6,55.0,13000.0,0,latih,0.333,0
+D175,Desa Budaya Pampang,4.5,1292.0,65000.0,1,latih,1.0,1
+D198,Bukit Laindeha,5.0,141.0,24000.0,1,latih,0.667,1
+D060,Pantai Angsana,4.5,1364.0,40000.0,1,latih,1.0,1
+D177,Pantai Indah Tanjung Aru,4.2,119.0,7000.0,1,latih,0.667,1
+D151,Rumah Marga Tjhia,4.5,5366.0,68000.0,1,latih,0.667,1
+D070,Desa Wisata Cibuntu,5.0,70.0,23000.0,0,latih,0.667,1
+D027,Pantai Faularan,3.8,103.0,13000.0,0,latih,0.0,0
+D013,Danau Sunter,4.2,1942.0,0.0,1,latih,1.0,1
+D163,Pantai Walakiri,4.2,1823.0,56000.0,1,latih,1.0,1
+D093,Pulau Rutong,4.4,1957.0,70000.0,1,latih,0.667,1
+D195,Makam Ki Ageng Selo,4.6,1014.0,70000.0,1,latih,0.667,1
+D069,M Bloc Space,4.9,925.0,0.0,1,latih,1.0,1
+D162,Taman Margasatwa Ragunan,4.4,4349.0,72000.0,1,latih,0.667,1
+D154,Pulau Maratua,2.9,30.0,15000.0,0,latih,0.333,0
+D049,Rumah Budaya Lepo Lorun,4.2,859.0,31000.0,1,latih,1.0,1
+D084,Prasasti Plumpungan,3.5,23.0,7000.0,0,latih,0.0,0
+D018,Museum Purna Bhakti Pertiwi,4.5,755.0,111000.0,0,latih,0.667,1
+D008,Rumah Si Pitung,4.4,4765.0,38000.0,1,latih,1.0,1
+D082,Desa Wisata Mondu,4.2,1379.0,102000.0,1,latih,1.0,1
+D120,Masjid Agung Purworejo,4.7,8396.0,13000.0,1,latih,1.0,1
+D182,Candi Sukuh,4.4,497.0,82000.0,1,latih,0.667,1
+D150,Taman Bambu,4.5,2920.0,65000.0,0,latih,0.667,1
+D065,Taman Impian Jaya Ancol,4.3,132.0,0.0,0,latih,0.667,1
+D174,Tugu Khatulistiwa,4.1,110.0,0.0,1,latih,0.667,1
+D092,Air Terjun Riam Merasap,4.5,69.0,0.0,1,latih,0.333,0
+D052,Pantai Batu Burung,4.5,2151.0,58000.0,1,latih,0.667,1
+D040,Museum Bahari,4.7,825.0,104000.0,1,latih,0.667,1
+D088,Punthuk Setumbu,4.4,61.0,0.0,0,latih,0.0,0
+D041,Gua Cingcoleng,4.0,56.0,5000.0,0,latih,0.0,0
+D128,Goa Lawa dan Goa Macan,3.8,99.0,6000.0,0,latih,0.0,0
+D046,Museum Indonesia,4.6,1291.0,57000.0,1,latih,1.0,1
+D032,Liang Wusu,4.4,1860.0,74000.0,1,latih,1.0,1
+D025,Gunung Pancar,4.5,13731.0,50000.0,1,latih,1.0,1
+D051,Taman Nasional Sebangau,5.0,384.0,8000.0,1,latih,1.0,1
+D169,Kampung Wisata Condet,4.2,1507.0,75000.0,1,latih,1.0,1
+D113,Museum Bank Indonesia,4.6,12389.0,57000.0,1,latih,1.0,1
+D090,Kampung Adat Tololela,4.2,161.0,0.0,0,latih,0.333,0
+D079,Perkampungan Budaya Betawi Setu Babakan,4.5,69.0,27000.0,1,latih,0.667,1
+D086,Gedung Birao,4.4,1306.0,14000.0,0,latih,0.667,1
+D024,Pantai Kawona,3.9,110.0,23000.0,1,latih,0.333,0
+D194,Taman Ayodia,4.7,576.0,0.0,1,latih,1.0,1
+D105,Museum Jenderal Sudirman,4.1,73.0,10000.0,0,latih,0.333,0
+D121,Gua Batu Cermin,4.4,238.0,4000.0,0,latih,0.667,1
+D167,Dunia Fantasi (Dufan),4.7,2739.0,42000.0,1,latih,1.0,1
+D077,Museum Wayang,4.6,2262.0,42000.0,1,latih,1.0,1
+D056,Pantai Pelabuhan Ratu,4.3,50.0,25000.0,1,latih,0.667,1
+D057,Taman Renungan Bung Karno,4.2,1269.0,21000.0,1,latih,1.0,1
+D012,Museum Layang-Layang Indonesia,4.0,430.0,0.0,1,latih,1.0,1
+D156,Museum Seni Rupa dan Keramik,4.0,497.0,11000.0,1,latih,1.0,1
+D015,Gunung Tangkuban Perahu,4.6,175.0,15000.0,1,latih,0.667,1
+D043,Benteng Makes,3.9,214.0,23000.0,0,latih,0.333,0
+D166,Wisata Sungai Koran,4.4,3394.0,111000.0,1,latih,1.0,1
+D108,Pantai Cemara Mangkupadi,3.9,341.0,3000.0,1,latih,0.667,1
+D002,Astana Giribangun,4.0,1184.5,10000.0,1,latih,1.0,1
+D089,Ekowisata Mangrove Konda Maloba,4.3,110.0,6000.0,1,latih,1.0,1
+D141,Museum Mandiri,4.5,875.0,0.0,1,latih,0.667,1
+D068,Rumah Budaya Sumba,4.4,734.0,16000.0,1,latih,0.333,0
+D004,Museum Sejarah Tarakan,4.3,4085.0,50000.0,1,latih,1.0,1
+D053,Curug Cimahi,5.0,565.0,13000.0,1,latih,1.0,1
+D007,Wisata Bamboo Rafting Loksado,4.3,365.0,26000.0,1,latih,1.0,1
+D072,Titik Nol Nusantara,4.4,53.0,0.0,0,latih,0.0,0
+D186,Taman Wisata Alam Camplong,3.7,72.0,0.0,0,latih,0.0,0
+D104,Curug Bajing,4.1,78.0,5000.0,1,latih,0.333,0
+D026,Kampung Batik Kemplong,4.2,159.0,16000.0,1,uji,1.0,1
+D164,Danau Biru Singkawang,4.5,2344.0,21000.0,1,uji,0.333,0
+D030,Umbul Manten,4.5,108.0,0.0,0,uji,0.333,0
+D157,Kawasan Konservasi Mangrove dan Bekantan,4.2,2902.0,158000.0,0,uji,1.0,1
+D039,Danau Labuan Cermin,4.7,6140.0,94000.0,1,uji,1.0,1
+D160,Candi Selogriyo,4.3,344.0,2000.0,0,uji,1.0,1
+D142,Air Terjun Binusan,4.6,687.0,93000.0,1,uji,0.667,1
+D155,Kampung Adat Todo,4.6,68.0,0.0,1,uji,0.333,0
+D172,Camp Leakey,3.9,377.0,26000.0,0,uji,0.333,0
+D135,Taman Safari Indonesia,4.4,4533.0,96000.0,1,uji,1.0,1
+D062,Kampung Adat Wae Rebo,4.2,59.0,12000.0,0,uji,0.333,0
+D091,Pantai Dampo Awang,3.6,96.0,17000.0,0,uji,0.333,0
+D037,Pulau Besar,3.4,37.0,9000.0,0,uji,0.0,0
+D087,Ketep Pass,3.9,6049.0,66000.0,1,uji,1.0,1
+D140,Benteng Pendem,4.2,125.0,4000.0,1,uji,0.667,1
+D147,Arboretum Nyaru Menteng,4.6,4952.0,37000.0,1,uji,1.0,1
+D076,Heritage PG Jatibarang,4.1,245.0,19000.0,1,uji,1.0,1
+D144,Kampung Tugu,4.6,1097.0,38000.0,1,uji,1.0,1
+D110,Masjid Raya Darussalam,4.4,2122.0,93000.0,0,uji,1.0,1
+D047,Air Terjun Cunca Plias,4.5,357.0,8000.0,0,uji,0.667,1
+D066,Astana Mangadeg,4.7,1028.0,48000.0,1,uji,1.0,1
+D059,Taman Jetayu,4.0,83.0,13000.0,0,uji,0.0,0
+D099,Kawah Putih,3.9,74.0,2000.0,0,uji,0.333,0
+D145,Gereja Blenduk,4.6,1058.0,0.0,1,uji,1.0,1
+D199,Candi Prambanan,4.5,61.0,3000.0,1,uji,0.333,0
+D143,Masjid Saka Tunggal Cikakak,4.0,359.0,10000.0,0,uji,1.0,1
+D001,Museum Wasaka,4.2,1685.0,0.0,1,uji,1.0,1
+D055,Tahura Sultan Adam,4.7,812.0,34000.0,0,uji,1.0,1
+D146,Kaligua,3.9,73.0,0.0,0,uji,0.333,0
+D080,Pintu Gerbang Majapahit Rondole,4.1,79.0,7000.0,0,uji,0.333,0
+D153,Alun-alun Tegal,4.3,1131.0,92000.0,1,uji,1.0,1
+D185,Curug Gomblang,4.4,1285.0,36000.0,1,uji,1.0,1
+D071,Taman Poci,4.7,4128.0,44000.0,1,uji,1.0,1
+D019,Pasar Terapung Lok Baintan,4.3,196.0,46000.0,1,uji,1.0,1
+D073,Kebun Raya Baturraden,4.5,1613.0,78000.0,1,uji,0.667,1
+D132,Air Terjun Cunca Rami,4.0,81.0,0.0,1,uji,0.0,0
+D010,Cimory on The Valley,4.5,819.0,62000.0,1,uji,0.667,1
+D042,Havana Hills,4.6,1179.0,13000.0,1,uji,0.667,1
+D129,Pantai Lamaru,3.6,58.0,11000.0,1,uji,0.333,0
+D014,Tebing Keraton,4.6,6510.0,32000.0,0,uji,1.0,1
+D168,Waduk Jatiluhur,4.7,2400.0,82000.0,1,uji,0.667,1
+D054,Museum Kesultanan Bulungan,4.8,205.0,20000.0,1,uji,0.667,1
+D106,Goa Maria Kerep Ambarawa,4.6,1311.0,102000.0,1,uji,0.667,1
+D191,Taman Digulis,4.6,564.0,26000.0,1,uji,0.667,1
+D098,Pantai Sembukan,4.5,666.0,0.0,0,uji,0.667,1
+D101,Museum Satria Mandala,4.4,654.0,59000.0,1,uji,1.0,1
+D006,Air Terjun Semolon,4.7,121.0,3000.0,0,uji,0.667,1
+D161,Tebet Eco Park,4.2,153.0,38500.0,0,uji,1.0,1
+D022,Hutan Kota Srengseng,4.6,2243.0,60000.0,1,uji,0.667,1
+D058,Keraton Kadariah,3.2,31.0,13000.0,0,uji,0.333,0
+D123,Pantai Manggar Segarasari,4.5,589.0,54000.0,1,uji,1.0,1
+D119,Taman Nasional Manupeu Tanah Daru,4.6,497.0,15000.0,1,uji,0.667,1
+D118,Taman Benyamin Sueb,4.6,1706.0,0.0,1,uji,1.0,1
+D048,Geopark Ciletuh,4.9,6025.0,88000.0,1,uji,1.0,1
+D109,Museum Konferensi Asia Afrika,4.3,778.0,30000.0,1,uji,1.0,1
+D138,Kampung Adat Tutubhada,3.1,31.0,17000.0,0,uji,0.333,0
+D067,Pantai Takisung,4.4,1996.0,35000.0,1,uji,1.0,1
+D107,Pantai Carnaval Ancol,4.7,6118.0,80000.0,1,uji,0.667,1
+D011,Gunung Egon,5.0,159.0,12000.0,1,uji,1.0,1
