@@ -1,0 +1,200 @@
+id,nama,provinsi,kabupaten_kota,kategori,subkategori,harga_tiket,rating,jumlah_ulasan,jumlah_fasilitas,jam_buka,jam_tutup,ada_pengelola_resmi,ada_foto,ramah_disabilitas,jarak_pusat_kota_km,latitude,longitude,terverifikasi,status
+D001,Museum Wasaka,Kalimantan Selatan,Banjarmasin,Sejarah,"Museum, sejarah",0,4.2,1685,5,07:00,16:00,1,1,1,7.8,-2.26379,115.461412,Ya,approved
+D002,Astana Giribangun,Jawa Tengah,Kab. Karanganyar,Religi,Makam Raja,10000,4.0,,4,07:00,18:00,1,0,0,0.5,-7.234495,110.487157,Ya,approved
+D003,Pantai Batu Lamampu,Kalimantan Utara,"Pulau Sebatik, Nunukan",Alam,"Pantai, alam",8000,4.0,21,5,06:00,18:00,0,1,0,18.3,2.889615,116.31311,Tidak,pending
+D004,Museum Sejarah Tarakan,Kalimantan Utara,Tarakan,Sejarah,"Museum, sejarah",50000,4.3,4085,5,06:00,22:00,1,1,1,10.8,3.7287,116.625257,Ya,approved
+D005,Pantai Tanah Kuning,Kalimantan Utara,Bulungan,Buatan,"Pantai, rekreasi",46000,4.5,123,4,09:00,22:00,0,0,0,68.1,3.197081,117.250649,Ya,approved
+D006,Air Terjun Semolon,Kalimantan Utara,Malinau,Alam,"Air terjun, air panas, alam",3000,4.7,121,2,06:00,22:00,0,0,0,49.6,3.07022,117.074972,Tidak,draft
+D007,Wisata Bamboo Rafting Loksado,Kalimantan Selatan,Hulu Sungai Selatan,Alam,"Sungai, petualangan",26000,4.3,365,2,07:00,21:00,0,1,0,78.9,-3.469365,115.537714,Ya,approved
+D008,Rumah Si Pitung,DKI Jakarta,Jakarta Utara,Sejarah,"Sejarah, budaya",38000,4.4,4765,9,08:00,16:00,1,1,0,0.5,-6.200972,106.822725,Ya,approved
+D009,Taman Legenda Keong Emas,DKI Jakarta,Jakarta Timur,Buatan,"Rekreasi, taman hiburan",42000,4.4,10313,5,07:00,16:00,1,1,1,0.5,-6.337023,106.712234,Ya,approved
+D010,Cimory on The Valley,Jawa Tengah,Kab. Semarang,Buatan,Buatan,62000,4.5,819,7,06:00,17:00,0,1,1,9.6,-7.397246,110.137255,Ya,approved
+D011,Gunung Egon,Nusa Tenggara Timur,Kab. Sikka,Alam,Gunung/Bukit/ Hutan,12000,5.0,159,3,08:00,16:00,0,0,0,84.8,-8.473975,121.163172,Ya,approved
+D012,Museum Layang-Layang Indonesia,DKI Jakarta,Jakarta Selatan,Sejarah,"Museum, edukasi",0,4.0,430,3,06:00,17:00,0,1,0,98.2,-6.297482,106.724733,Ya,approved
+D013,Danau Sunter,DKI Jakarta,Jakarta Utara,Buatan,"Danau, rekreasi",0,4.2,1942,6,08:00,22:00,1,1,1,9.4,-6.159717,106.952126,Ya,approved
+D014,Tebing Keraton,Jawa Barat,"Puncak Kordon, Cihargem Puncak, RT.2/RW.10, Ciburial, Kec. Cimenyan, Bandung Barat, Jawa Barat 40198",Alam,Alam,32000,4.6,6510,7,00:00,23:59,1,1,1,14.9,-6.534108,107.356998,Tidak,pending
+D015,Gunung Tangkuban Perahu,Jawa Barat,Kabupaten Bandung Barat,Alam,Alam,15000,4.6,175,2,08:00,16:00,1,1,0,17.1,-7.420283,106.901023,Ya,approved
+D016,Taman Nasional Danau Sentarum,Kalimantan Barat,Kapuas Hulu,Alam,"Danau, konservasi, ekowisata",0,3.7,22,2,07:00,21:00,0,1,1,18.4,-0.454901,110.773827,Tidak,draft
+D017,Taman Cattleya,DKI Jakarta,Jakarta Barat,Buatan,"Taman kota, rekreasi",78000,4.4,,6,09:00,17:00,1,1,1,9.0,-6.245389,106.828313,Ya,approved
+D018,Museum Purna Bhakti Pertiwi,DKI Jakarta,Jakarta Timur,Sejarah,"Museum, sejarah",111000,4.5,755,8,09:00,22:00,1,1,1,0.5,,106.93672,Tidak,draft
+D019,Pasar Terapung Lok Baintan,Kalimantan Selatan,Kabupaten Banjar,Kuliner,"Budaya, kuliner, sungai",46000,4.3,196,4,07:00,17:00,1,1,1,15.9,-2.579028,115.545777,Ya,approved
+D020,Museum Mulawarman,Kalimantan Timur,Tenggarong,Sejarah,"Museum, sejarah, budaya",11000,4.0,51,2,09:00,17:00,1,1,0,16.5,-1.124085,117.163854,Tidak,draft
+D021,Pantai Kalala,Nusa Tenggara Timur,Kab. Sumba Timur,Alam,Pantai/Bahari,9000,4.1,93,0,00:00,23:59,1,0,0,97.1,-8.396242,122.829743,Tidak,draft
+D022,Hutan Kota Srengseng,DKI Jakarta,Jakarta Barat,Alam,"Alam, konservasi",60000,4.6,2243,7,06:00,22:00,1,1,1,5.8,-6.13143,106.766418,Ya,approved
+D023,Taman Air Sunyaragi,Jawa Barat,"Jl. Sunyaragi No.5, Sunyaragi, Kec. Kesambi, Kota Cirebon, Jawa Barat 45132",Sejarah,"Sejarah, Budaya",1000,4.4,46,2,07:00,21:00,1,0,0,31.1,-7.216992,106.56617,Tidak,draft
+D024,Pantai Kawona,Nusa Tenggara Timur,Kab. Sumba Barat Daya,Alam,Pantai/Bahari,23000,3.9,110,4,08:00,22:00,1,1,0,13.4,-9.357105,119.792848,Ya,approved
+D025,Gunung Pancar,Jawa Barat,Kabupaten Bogor,Alam,Alam,50000,4.5,13731,4,07:00,18:00,1,1,1,7.7,-6.492811,108.089584,Ya,approved
+D026,Kampung Batik Kemplong,Jawa Tengah,Kab. Pekalongan,Desa Wisata,Desa Wisata,16000,4.2,159,1,07:00,21:00,0,1,0,98.5,-7.360502,110.02671,Ya,approved
+D027,Pantai Faularan,Nusa Tenggara Timur,Kab. Timor Tengah Utara,Alam,Pantai/Bahari,,3.8,103,2,08:00,16:00,0,1,0,24.3,-8.344709,124.613044,Tidak,pending
+D028,Hutan Mangrove PIK,DKI Jakarta,Jakarta Utara,Alam,"Alam, ekowisata",31000,4.6,391,7,00:00,23:59,1,1,1,0.5,-6.326053,106.720519,Ya,approved
+D029,Pantai Pangandaran,Jawa Barat,Jawa Barat,Alam,Alam,0,4.4,110,0,09:00,17:00,0,0,0,86.3,-7.458524,107.809566,Tidak,rejected
+D030,Umbul Manten,Jawa Tengah,Kab. Klaten,Alam,Umbul,0,4.5,108,1,00:00,23:59,0,0,0,92.7,-6.849356,109.630283,Tidak,pending
+D031,Taman Mini Indonesia Indah (TMII),DKI Jakarta,Jakarta Timur,Buatan,"Budaya, edukasi, rekreasi",0,4.6,57,4,09:00,17:00,0,0,0,111.6,-6.264694,106.918167,Tidak,rejected
+D032,Liang Wusu,Nusa Tenggara Timur,Kab. Manggarai Timur,Alam,Gua,74000,4.4,1860,4,08:00,16:00,1,1,0,5.1,-8.338088,123.230336,Ya,approved
+D033,Gunung Gede Pangrango,Jawa Barat,Kabupaten Cianjur,Alam,Alam,15000,4.1,152,3,09:00,17:00,0,1,0,46.7,-6.46351,107.318379,Ya,approved
+D034,Pulau Kakaban,Kalimantan Timur,Berau,Alam,"Pulau, konservasi",18000,3.8,190,2,08:00,22:00,0,0,0,71.4,-0.576123,115.982518,Tidak,pending
+D035,Gunung Papandayan,Jawa Barat,Kabupaten Garut,Alam,Alam,17000,4.6,224,2,08:00,17:00,0,0,0,61.9,-7.002965,107.301458,Tidak,draft
+D036,Green Canyon,Jawa Barat,"Jl. Raya Cijulang, RT.02/RW.10, Dusun. Karangpaci, Kertayasa, Kec. Cijulang, Kab. Pangandaran, Jawa Barat 46394",Alam,Alam,7000,3.9,60,6,06:00,18:00,1,1,0,20.7,-7.445409,108.316702,Ya,approved
+D037,Pulau Besar,Nusa Tenggara Timur,Kab. Sikka,Alam,Pulau & Spot Selam/Snorkeli ng,9000,3.4,37,2,07:00,21:00,0,1,0,15.4,-8.539188,119.08703,Tidak,rejected
+D038,Pulau Kembang,Kalimantan Selatan,Barito Kuala,Alam,"Konservasi, satwa",0,4.3,68,3,08:00,21:00,0,1,0,53.2,-2.848271,115.381473,Ya,approved
+D039,Danau Labuan Cermin,Kalimantan Timur,Berau,Alam,"Danau, wisata alam",94000,4.7,6140,5,06:00,22:00,1,1,1,17.1,1.327201,115.546789,Ya,approved
+D040,Museum Bahari,DKI Jakarta,Jakarta Utara,Sejarah,"Museum, sejarah",104000,4.7,825,7,07:00,17:00,1,1,1,5.4,-6.142684,106.772229,Ya,approved
+D041,Gua Cingcoleng,Nusa Tenggara Timur,Kab. Manggarai Timur,Alam,Gua,5000,4.0,56,4,00:00,23:59,1,0,1,5.5,-8.405952,124.196266,Tidak,pending
+D042,Havana Hills,Jawa Tengah,Kab. Cilacap,Buatan,Buatan,13000,4.6,1179,3,07:00,21:00,0,0,0,91.2,-7.605702,108.990971,Ya,approved
+D043,Benteng Makes,Nusa Tenggara Timur,Kab. Belu,Sejarah,Museum & Situs Sejarah,23000,3.9,214,0,08:00,21:00,0,1,1,88.2,-8.852284,123.175047,Tidak,draft
+D044,Kebun Raya Bogor,Jawa Barat,Kota Bogor,Budaya,"Alam, Edukasi",4000,3.9,98,1,07:00,22:00,0,0,1,17.6,-6.488234,107.210778,Tidak,rejected
+D045,Museum Sejarah Jakarta (Museum Fatahillah),DKI Jakarta,Jakarta Barat,Sejarah,"Museum, sejarah",39000,4.3,21,0,07:00,22:00,1,1,0,97.9,-6.11207,106.798572,Ya,approved
+D046,Museum Indonesia,DKI Jakarta,Jakarta Timur,Sejarah,"Museum, budaya",57000,4.6,1291,7,09:00,18:00,1,1,1,10.1,-6.263452,106.916065,Ya,approved
+D047,Air Terjun Cunca Plias,Nusa Tenggara Timur,Kab. Manggarai Barat,Alam,Air Terjun,8000,4.5,357,1,07:00,16:00,1,1,0,64.4,-9.456782,120.053072,Tidak,pending
+D048,Geopark Ciletuh,Jawa Barat,Kabupaten Sukabumi,Alam,Alam,88000,4.9,6025,7,08:00,21:00,1,1,1,11.6,-7.388569,108.00274,Ya,approved
+D049,Rumah Budaya Lepo Lorun,Nusa Tenggara Timur,Kab. Sikka,Sejarah,Museum & Situs Sejarah,31000,4.2,859,4,08:00,21:00,1,0,1,16.1,-9.455343,122.222908,Ya,approved
+D050,Museum Kayu Sampit,Kalimantan Tengah,Kotawaringin Timur,Sejarah,"Museum, edukasi",0,3.8,56,2,06:00,16:00,0,1,0,32.8,-1.769151,113.423782,Tidak,pending
+D051,Taman Nasional Sebangau,Kalimantan Tengah,Palangka Raya dan sekitarnya,Alam,"Ekowisata, hutan gambut",Rp 8.000,5.0,384,2,08:00,21:00,0,1,0,26.1,-1.334071,112.270062,Ya,approved
+D052,Pantai Batu Burung,Kalimantan Barat,Singkawang,Alam,"Pantai, fotografi",58000,4.5,2151,5,06:00,17:00,0,1,0,1.7,-1.359562,111.793723,Ya,approved
+D053,Curug Cimahi,Jawa Barat,Kabupaten Bandung Barat,Alam,Alam,,5.0,565,3,00:00,23:59,0,1,0,58.5,-6.889144,106.956781,Ya,approved
+D054,Museum Kesultanan Bulungan,Kalimantan Utara,"Tanjung Palas, Bulungan",Sejarah,"Museum, budaya, sejarah",20000,4.8,205,2,09:00,21:00,1,0,1,49.2,3.184519,116.384819,Ya,approved
+D055,Tahura Sultan Adam,Kalimantan Selatan,Kabupaten Banjar,Budaya,"Hutan, alam, edukasi",34000,4.7,812,0,09:00,16:00,1,0,0,77.9,-2.437963,115.017674,Tidak,pending
+D056,Pantai Pelabuhan Ratu,Jawa Barat,Kota Palabuhanratu,Alam,Alam,25000,4.3,50,3,09:00,17:00,0,1,0,105.8,-6.824871,107.845878,Ya,approved
+D057,Taman Renungan Bung Karno,Nusa Tenggara Timur,Kab. Ende,Sejarah,Museum & Situs Sejarah,21000,4.2,1269,3,08:00,21:00,1,1,1,9.8,-9.876012,123.921811,Ya,approved
+D058,Keraton Kadariah,Kalimantan Barat,Pontianak,Sejarah,"Sejarah, budaya",13000,3.2,31,5,09:00,21:00,0,0,0,37.3,0.889086,110.644191,Tidak,pending
+D059,Taman Jetayu,Jawa Tengah,Kota Pekalongan,Alam,Taman,13000,4.0,83,3,08:00,18:00,0,0,1,37.4,-7.225935,111.024308,Tidak,rejected
+D060,Pantai Angsana,Kalimantan Selatan,Tanah Bumbu,Alam,"Pantai, bahari",40000,4.5,1364,4,06:00,22:00,1,1,0,3.4,-2.773584,115.082908,Ya,approved
+D061,Pantai Watotena (Adonara),Nusa Tenggara Timur,Kab. Flores Timur,Alam,Pantai/Bahari,0,4.3,399,0,07:00,22:00,1,1,0,52.6,-9.782031,120.53703,Ya,approved
+D062,Kampung Adat Wae Rebo,Nusa Tenggara Timur,Kab. Manggarai,Desa Wisata,Kampung Adat & Megalitik,12000,4.2,59,5,09:00,22:00,1,1,0,37.8,-8.473315,121.259254,Tidak,rejected
+D063,Saung Angklung Udjo,Jawa Barat,Kota Bandung,Budaya,Budaya,47000,4.7,1222,4,09:00,21:00,1,1,1,6.9,-6.499469,106.78142,Ya,approved
+D064,Kampung Adat Tarung,Nusa Tenggara Timur,Kab. Sumba Barat,Desa Wisata,Kampung Adat & Megalitik,7000,3.7,10,1,09:00,16:00,1,1,1,4.5,-8.771594,121.826079,Tidak,draft
+D065,Taman Impian Jaya Ancol,DKI Jakarta,Jakarta Utara,Buatan,"Rekreasi, pantai",0,4.3,132,4,08:00,18:00,1,0,0,13.8,-6.202779,106.773657,Tidak,pending
+D066,Astana Mangadeg,Jawa Tengah,Kab. Karanganyar,Religi,Makam Raja,48000,4.7,1028,6,07:00,16:00,1,1,0,7.3,-7.605683,110.450339,Ya,approved
+D067,Pantai Takisung,Kalimantan Selatan,Tanah Laut,Buatan,"Pantai, rekreasi",35000,4.4,1996,4,09:00,16:00,1,1,1,7.9,-2.98047,114.998878,Ya,approved
+D068,Rumah Budaya Sumba,Nusa Tenggara Timur,Kab. Sumba Barat Daya,Sejarah,Museum & Pusat Budaya,16000,4.4,734,2,07:00,16:00,1,1,0,94.8,-12.4,124.180993,Ya,approved
+D069,M Bloc Space,DKI Jakarta,,Alam,"Wisata urban, kreatif",0,4.9,925,9,09:00,16:00,1,1,1,9.4,-6.126551,106.730599,Ya,approved
+D070,Desa Wisata Cibuntu,Jawa Barat,Kabupaten Kuningan,Budaya,"Alam, Budaya",23000,5.0,70,2,06:00,18:00,1,0,0,106.5,-6.687166,107.33368,Tidak,pending
+D071,Taman Poci,Jawa Tengah,Kota Tegal,Alam,Taman,44000,4.7,4128,8,08:00,22:00,1,1,1,0.5,-7.529187,110.390709,Ya,approved
+D072,Titik Nol Nusantara,Kalimantan Timur,"Sepaku, Penajam Paser Utara",Budaya,"Landmark, edukasi",0,4.4,53,1,07:00,21:00,1,0,1,35.7,-1.301489,117.768724,Tidak,pending
+D073,Kebun Raya Baturraden,Jawa Tengah,Kab. Banyumas,Buatan,Buatan,78000,4.5,1613,6,08:00,17:00,1,1,0,6.3,-6.871632,109.961384,Ya,approved
+D074,Taman Nasional Kutai,Kalimantan Timur,Kutai Timur dan Bontang,Alam,"Konservasi, hutan, satwa",10000,3.7,47,3,09:00,18:00,1,1,0,13.4,-0.501442,115.666853,Ya,approved
+D075,Pulau Lemukutan,Kalimantan Barat,Bengkayang,Alam,"Pulau, bahari",29000,4.9,113,2,00:00,23:59,0,1,0,94.3,-0.286389,111.932851,Ya,approved
+D076,Heritage PG Jatibarang,Jawa Tengah,Kab. Brebes,Sejarah,Sejarah,19000,4.1,245,3,08:00,22:00,0,1,0,99.5,-6.744312,109.164506,Ya,approved
+D077,Museum Wayang,DKI Jakarta,Jakarta Barat,Sejarah,"Museum, budaya",42000,4.6,2262,7,09:00,16:00,1,0,0,2.8,-6.198188,106.898153,Ya,approved
+D078,Kampung Adat Wajo,Nusa Tenggara Timur,Kab. Nagekeo,Desa Wisata,Kampung Adat & Megalitik,12000,3.9,75,6,06:00,22:00,1,0,0,29.4,-10.184134,122.045237,Tidak,draft
+D079,Perkampungan Budaya Betawi Setu Babakan,DKI Jakarta,Jakarta Selatan,Budaya,"Budaya, edukasi",27000,4.5,69,1,09:00,16:00,0,1,0,51.4,-6.189071,106.963308,Ya,approved
+D080,Pintu Gerbang Majapahit Rondole,Jawa Tengah,Kab. Pati,Sejarah,Sejarah,7000,4.1,79,2,08:00,22:00,0,0,1,43.8,-6.605755,109.703264,Tidak,pending
+D081,Keraton Kadariah ,Kalimantan Barat,Pontianak,Sejarah,"Sejarah, budaya",13000,3.2,31,5,09:00,21:00,0,0,0,37.3,0.889086,110.644191,Tidak,pending
+D082,Desa Wisata Mondu,Nusa Tenggara Timur,Kab. Sumba Timur,Desa Wisata,Desa Wisata & Tenun Ikat,102000,,1379,8,,17:00,1,1,1,11.3,-10.227192,123.028956,Ya,approved
+D083,Taman Literasi Martha Tiahahu,DKI Jakarta,Jakarta Selatan,Budaya,"Taman kota, edukasi",20000,4.4,3169,7,06:00,16:00,1,1,1,7.3,-6.136708,106.915661,Tidak,draft
+D084,Prasasti Plumpungan,Jawa Tengah,Kota Salatiga,Sejarah,Sejarah,7000,3.5,23,3,08:00,21:00,1,0,0,12.2,-7.367695,110.91206,Tidak,rejected
+D085,Vihara Dharma Bhakti,DKI Jakarta,Jakarta Barat,Religi,"Religi, budaya",64000,4.6,11404,4,09:00,22:00,0,1,0,6.9,-6.216637,106.891391,Ya,approved
+D086,Gedung Birao,Jawa Tengah,Kota Tegal,Sejarah,Sejarah,14000,4.4,1306,7,09:00,22:00,1,1,1,16.8,-6.746661,110.192586,Tidak,rejected
+D087,Ketep Pass,Jawa Tengah,Kab. Magelang,Alam,Gunung/Panorama,66000,3.9,6049,5,07:00,17:00,1,1,1,11.9,-6.906028,110.691265,Ya,approved
+D088,Punthuk Setumbu,Jawa Tengah,Kab. Magelang,Alam,Bukit/Sunrise,0,4.4,61,1,07:00,18:00,0,0,1,66.4,-7.609117,110.244859,Tidak,pending
+D089,Ekowisata Mangrove Konda Maloba,Nusa Tenggara Timur,Kab. Sumba Tengah,Alam,Pantai & Mangrove,6000,4.3,110,2,00:00,23:59,1,1,0,22.1,-8.832013,119.081513,Ya,approved
+D090,Kampung Adat Tololela,Nusa Tenggara Timur,Kab. Ngada,Desa Wisata,Kampung Adat & Megalitik,0,4.2,161,2,07:00,22:00,0,0,0,79.3,-10.125414,123.035862,Tidak,pending
+D091,Pantai Dampo Awang,Jawa Tengah,Kab. Rembang,Alam,Pantai,17000,3.6,96,5,06:00,18:00,0,0,1,25.8,-7.608282,109.411786,Tidak,pending
+D092,Air Terjun Riam Merasap,Kalimantan Barat,Bengkayang,Alam,"Air terjun, alam",0,4.5,69,2,08:00,22:00,1,1,0,35.5,0.992831,109.610498,Ya,approved
+D093,Pulau Rutong,Nusa Tenggara Timur,Kab. Ngada,Alam,Pulau & Spot Selam/Snorkeli ng,70000,,1957,8,06:00,17:00,1,1,0,15.4,-9.549169,119.613527,Ya,approved
+D094,Air Panas Malanage,Nusa Tenggara Timur,Kab. Ngada,Alam,Air Panas,3000,6.2,39,3,09:00,22:00,1,0,1,28.4,-9.621806,119.908745,Tidak,pending
+D095,Monumen Pancasila Sakti,DKI Jakarta,Jakarta Timur,Sejarah,"Sejarah, edukasi",59000,4.3,980,7,08:00,16:00,1,1,1,0.5,-6.357733,106.939891,Ya,approved
+D096,Pantai Amal,Kalimantan Utara,Tarakan,Kuliner,"Pantai, kuliner",53000,4.3,2351,4,08:00,17:00,0,1,0,12.2,2.800642,115.575218,Ya,approved
+D097,Istana Kuning,Kalimantan Tengah,Pangkalan Bun,Sejarah,"Sejarah, budaya",7000,3.9,20,6,08:00,21:00,0,1,1,26.1,-2.7338,113.548333,Tidak,pending
+D098,Pantai Sembukan,Jawa Tengah,Kab. Wonogiri,Alam,Pantai,0,4.5,666,7,09:00,22:00,1,1,1,7.7,-7.122565,109.827299,Tidak,draft
+D099,Kawah Putih,Jawa Barat,Kabupaten Bandung,Alam,Alam,Rp 2.000,3.9,74,4,00:00,23:59,0,0,0,27.5,-7.429794,107.662928,Tidak,draft
+D100,Kota Tua Jakarta,DKI Jakarta,Jakarta Barat,Sejarah,"Sejarah, budaya",99000,4.2,4944,5,08:00,18:00,1,1,1,0.5,-6.287444,106.79692,Ya,approved
+D101,Museum Satria Mandala,DKI Jakarta,Jakarta Selatan,Sejarah,"Museum, sejarah",59000,4.4,654,9,08:00,21:00,1,1,1,12.0,-6.201763,106.743125,Ya,approved
+D102,Telaga Silating,Jawa Tengah,Kab. Pemalang,Alam,Telaga,Gratis,3.6,29,4,00:00,23:59,0,0,0,49.7,-7.554474,109.621857,Tidak,draft
+D103,Waduk Gunung Rowo,Jawa Tengah,Kab. Pati,Buatan,Waduk,10000,3.9,119,2,07:00,17:00,0,1,0,86.0,-6.66747,110.915262,Tidak,rejected
+D104,Curug Bajing,Jawa Tengah,Kab. Pekalongan,Alam,Air Terjun,5000,4.1,78,3,09:00,18:00,1,1,0,46.2,-6.943136,110.309368,Ya,approved
+D105,Museum Jenderal Sudirman,Jawa Tengah,Kota Magelang,Sejarah,Sejarah,10000,4.1,73,3,08:00,16:00,1,0,0,28.1,-7.612273,109.230109,Tidak,pending
+D106,Goa Maria Kerep Ambarawa,Jawa Tengah,Kab. Semarang,Religi,Religi (Katolik),102000,4.6,1311,9,08:00,21:00,1,1,1,2.6,-6.816566,110.193525,Ya,approved
+D107,Pantai Carnaval Ancol,DKI Jakarta,Jakarta Utara,Buatan,"Pantai, rekreasi",80000,4.7,6118,4,08:00,21:00,1,1,1,6.1,-6.348726,106.717913,Ya,approved
+D108,Pantai Cemara Mangkupadi,Kalimantan Utara,Bulungan,Buatan,"Pantai, rekreasi",3000,3.9,341,3,08:00,18:00,0,1,0,29.3,2.915674,117.331088,Ya,approved
+D109,Museum Konferensi Asia Afrika,Jawa Barat,Kota Bandung,Sejarah,Sejarah,30000,,778,6,,21:00,0,1,1,4.3,-6.568094,108.314581,Ya,approved
+D110,Masjid Raya Darussalam,Kalimantan Tengah,Palangka Raya,Religi,"Arsitektur, religi",93000,4.4,2122,6,09:00,18:00,1,1,0,12.8,-1.09764,113.288936,Tidak,pending
+D111,Desa Wisata Candirejo,Jawa Tengah,Kab. Magelang,Desa Wisata,Desa Wisata,15000,4.5,2649,7,06:00,22:00,1,1,0,5.3,-7.589371,110.753061,Ya,approved
+D112,Keraton Kasepuhan,Jawa Barat,Kota Cirebon,Sejarah,"Sejarah, Budaya",55000,4.1,142,9,09.00,17:00,1,1,1,0.5,2.95,107.221432,Ya,approved
+D113,Museum Bank Indonesia,DKI Jakarta,Jakarta Barat,Sejarah,"Museum, edukasi",57000,4.6,12389,5,07:00,16:00,1,1,1,0.5,-6.240117,106.810062,Ya,approved
+D114,Dermaga Putih,Nusa Tenggara Timur,Kab. Manggarai Barat,Alam,Pantai/Bahari,10000,4.2,484,1,08:00,18:00,0,0,0,87.9,-8.372396,122.404943,Tidak,pending
+D115,Batu Bolong,Nusa Tenggara Timur,Kab. Manggarai Barat,Alam,Pulau & Spot Selam/Snorkeli ng,0,4.4,294,3,00:00,23:59,1,1,1,0.5,-8.856017,123.590277,Ya,approved
+D116,Pantai Logending,Jawa Tengah,Kab. Kebumen,Alam,Pantai,,3.6,55,2,09:00,22:00,0,0,0,7.8,-7.54579,109.458142,Tidak,pending
+D117,Museum Balanga,Kalimantan Tengah,Palangka Raya,Sejarah,"Museum, sejarah, budaya",0,4.5,403,2,09:00,22:00,0,1,0,81.7,-2.06096,112.835647,Ya,approved
+D118,Taman Benyamin Sueb,DKI Jakarta,Jakarta Timur,Sejarah,"Budaya, sejarah",0,4.6,1706,7,09:00,22:00,1,1,1,8.5,-6.195055,106.809823,Ya,approved
+D119,Taman Nasional Manupeu Tanah Daru,Nusa Tenggara Timur,Kab. Sumba Barat,Alam,Gunung/Bukit/ Hutan,Rp 15.000,4.6,497,1,00:00,23:59,0,1,0,58.2,-8.713182,123.111319,Ya,approved
+D120,Masjid Agung Purworejo,Jawa Tengah,Kab. Purworejo,Religi,Religi (Islam),13000,4.7,8396,8,07:00,22:00,1,1,1,12.1,-6.738912,109.855953,Ya,approved
+D121,Gua Batu Cermin,Nusa Tenggara Timur,Kab. Manggarai Barat,Alam,Gua,4000,,238,2,09:00,16:00,1,0,0,26.7,-9.402173,122.531409,Tidak,draft
+D122,Pasar Gede,Jawa Tengah,Kota Surakarta (Solo),Budaya,Budaya,11000,3.9,186,2,09:00,16:00,1,0,1,27.0,-7.412293,109.259603,Tidak,pending
+D123,Pantai Manggar Segarasari,Kalimantan Timur,Balikpapan,Alam,"Pantai, keluarga",54000,4.5,589,7,07:00,16:00,1,1,1,4.8,-0.888624,115.882829,Ya,approved
+D124,Bukit Cinta,Nusa Tenggara Timur,Kab. Manggarai Barat,Alam,Gunung/Bukit/ Hutan,89000,0,6550,5,06:00,16:00,1,1,0,24.7,-9.660132,122.57706,Ya,approved
+D125,Waterfront City Marina Labuan Bajo,Nusa Tenggara Timur,Kab. Manggarai Barat,Alam,Taman/Rekrea si/Lainnya,,4.4,41,3,06:00,21:00,0,0,0,37.2,-9.879051,120.019057,Tidak,pending
+D126,Pantai Oetune,Nusa Tenggara Timur,Kab. Timor Tengah Selatan,Alam,Pantai/Bahari,0,4.6,291,2,08:00,17:00,0,0,0,91.5,-9.053506,121.133721,Ya,approved
+D127,Pantai Baliana,Nusa Tenggara Timur,Kab. Kupang,Alam,Pantai/Bahari,27000,4.3,1251,6,00:00,23:59,1,1,1,6.4,-9.640668,122.22934,Ya,approved
+D128,Goa Lawa dan Goa Macan,Jawa Tengah,Kab. Grobogan,Alam,Gua,6000,3.8,99,5,00:00,23:59,1,0,0,5.7,-7.022475,111.155266,Tidak,draft
+D129,Pantai Lamaru,Kalimantan Timur,Balikpapan,Buatan,"Pantai, rekreasi keluarga",11000,3.6,58,2,09:00,16:00,1,0,1,36.1,0.530111,117.695692,Ya,approved
+D130,Argotelo,Jawa Tengah,Kota Salatiga,Alam,Alam,10000,4.4,403,2,00:00,23:59,0,0,0,94.6,-7.153874,110.584177,Tidak,pending
+D131,Petak Sembilan,DKI Jakarta,Jakarta Barat,Kuliner,"Kuliner, budaya",Rp 36.000,4.5,2064,5,06:00,18:00,1,1,1,2.6,-6.247738,106.757572,Ya,approved
+D132,Air Terjun Cunca Rami,Nusa Tenggara Timur,Kab. Manggarai Barat,Alam,Air Terjun,0,4.0,81,3,09:00,17:00,0,1,0,20.5,-9.334241,123.422834,Ya,approved
+D133,Taman Mini Indonesia Indah (TMII) ,DKI Jakarta,Jakarta Timur,Buatan,"Budaya, edukasi, rekreasi",0,4.6,57,4,09:00,17:00,0,0,0,111.6,-6.264694,106.918167,Tidak,rejected
+D134,Pulau Derawan,Kalimantan Timur,Berau,Alam,"Pulau, snorkeling, diving",0,4.9,114,0,09:00,16:00,1,0,0,72.6,-0.114697,116.856498,Ya,approved
+D135,Taman Safari Indonesia,Jawa Barat,Kabupaten Bogor,Buatan,"Edukasi, Rekreasi",96000,4.4,4533,5,06.00,18:00,1,1,1,15.9,-7.111211,107.549285,Ya,approved
+D136,MUSEUM BASOEKI ABDULLAH,DKI Jakarta,Jakarta Selatan,Sejarah,"Museum, seni",20000,4.7,4751,6,06:00,21:00,0,0,1,10.0,-6.140666,106.806888,Ya,approved
+D137,Pantjoran PIK,DKI Jakarta,Jakarta Utara,Kuliner,"Kuliner, budaya",31000,4.7,1100,7,06:00,17:00,0,1,1,9.3,-6.126403,106.789601,Ya,approved
+D138,Kampung Adat Tutubhada,Nusa Tenggara Timur,,Desa Wisata,Kampung Adat & Megalitik,17000,3.1,31,3,07:00,17:00,0,1,0,28.4,-8.621992,123.236703,Tidak,pending
+D139,Museum Basoeki Abdullah,DKI Jakarta,Jakarta Selatan,Sejarah,"Museum, seni",20000,4.7,4751,6,06:00,21:00,0,0,1,10.0,-6.140666,106.806888,Ya,approved
+D140,Benteng Pendem,Jawa Tengah,Kab. Cilacap,Sejarah,Sejarah,4000,4.2,125,3,09:00,22:00,1,0,1,30.1,-6.586884,110.558438,Ya,approved
+D141,Museum Mandiri,DKI Jakarta,Jakarta Barat,Sejarah,"Museum, sejarah",0,4.5,875,6,08:00,16:00,1,1,1,9.7,-6.350051,106.77049,Ya,approved
+D142,Air Terjun Binusan,Kalimantan Utara,Nunukan,Alam,"Air terjun, ekowisata",93000,4.6,687,7,08:00,17:00,1,1,0,6.7,2.633729,116.407174,Ya,approved
+D143,Masjid Saka Tunggal Cikakak,Jawa Tengah,Kab. Banyumas,Religi,Religi (Islam),10000,4.0,359,2,07:00,18:00,0,1,0,40.5,-7.363318,111.140546,Tidak,rejected
+D144,Kampung Tugu,DKI Jakarta,,Sejarah,"Budaya, sejarah",38000,4.6,1097,4,08:00,16:00,1,1,1,0.5,-6.361094,106.955778,Ya,approved
+D145,Gereja Blenduk,Jawa Tengah,Kota Semarang,Religi,Religi (Kristen),0,4.6,1058,3,08:00,17:00,0,1,1,5.4,-6.745141,110.825446,Ya,approved
+D146,Kaligua,Jawa Tengah,Kab. Brebes,Alam,Gunung/Kebun Teh,0,3.9,73,1,07:00,21:00,0,1,0,27.8,-6.693382,110.883937,Tidak,draft
+D147,Arboretum Nyaru Menteng,Kalimantan Tengah,Palangka Raya,Budaya,"Hutan, konservasi, edukasi",37000,4.6,4952,5,08:00,21:00,1,1,1,7.3,-1.021283,112.473445,Ya,approved
+D148,Taman Nasional Tanjung Puting,Kalimantan Tengah,Kotawaringin Barat,Alam,"Ekowisata, satwa, hutan",36000,4.7,125,2,09:00,17:00,0,0,0,68.1,-0.695714,111.570779,Tidak,draft
+D149,Omah Lawang Ombo Lasem,Jawa Tengah,Kab. Rembang,Sejarah,Sejarah,19000,4.2,126,2,09:00,17:00,1,0,0,66.0,-7.130033,110.020198,Ya,approved
+D150,Taman Bambu,DKI Jakarta,Jakarta Timur,Buatan,"Taman kota, rekreasi",65000,4.5,2920,6,07:00,16:00,1,1,0,16.6,-6.202619,106.962075,Tidak,pending
+D151,Rumah Marga Tjhia,Kalimantan Barat,Singkawang,Sejarah,"Sejarah, budaya",68000,4.5,5366,5,06:00,17:00,1,1,1,10.1,-0.85142,110.014941,Ya,approved
+D152,Pantai Pasir Panjang,Kalimantan Barat,Singkawang,Buatan,"Pantai, rekreasi",15000,3.8,205,2,07:00,21:00,1,1,1,36.3,-1.281943,112.213832,Ya,approved
+D153,Alun-alun Tegal,Jawa Tengah,Kota Tegal,Alam,Taman Kota,92000,4.3,1131,9,07:00,16:00,1,1,1,11.6,-6.884404,109.337401,Ya,approved
+D154,Pulau Maratua,Kalimantan Timur,Berau,Alam,"Pulau, bahari, diving",15000,2.9,30,0,00:00,23:59,1,0,0,28.9,0.667692,116.106022,Tidak,pending
+D155,Kampung Adat Todo,Nusa Tenggara Timur,Kab. Manggarai,Desa Wisata,Kampung Adat & Megalitik,0,4.6,68,3,08:00,22:00,0,1,1,18.2,-8.65329,123.078318,Ya,approved
+D156,Museum Seni Rupa dan Keramik,DKI Jakarta,Jakarta Barat,Sejarah,"Museum, seni",11000,4.0,,2,07:00,18:00,1,1,1,32.4,-6.134806,106.893442,Ya,approved
+D157,Kawasan Konservasi Mangrove dan Bekantan,Kalimantan Utara,Tarakan,Budaya,"Mangrove, satwa, edukasi",158000,4.2,2902,9,08:00,18:00,1,0,1,0.5,3.907539,116.810528,Tidak,pending
+D158,Gunung Meja,Nusa Tenggara Timur,Kab. Sumba Timur,Alam,Bukit & Savana,0,4.4,253,1,06:00,16:00,0,1,0,106.8,-8.640607,122.107649,Ya,approved
+D159,Taman Langsat,DKI Jakarta,Jakarta Selatan,Alam,"Taman kota, alam",1000,4.1,89,6,09:00,18:00,1,0,0,25.6,-6.229261,106.947677,Tidak,draft
+D160,Candi Selogriyo,Jawa Tengah,Kab. Magelang,Sejarah,Sejarah,2000,,344,2,08:00,21:00,0,0,1,0.5,-7.080382,109.946171,Tidak,draft
+D161,Tebet Eco Park,DKI Jakarta,Jakarta Selatan,Buatan,"Taman kota, rekreasi",,4.2,153,2,06:00,18:00,0,0,0,106.4,-6.220565,106.959663,Tidak,draft
+D162,Taman Margasatwa Ragunan,DKI Jakarta,Jakarta Selatan,Budaya,"Kebun binatang, edukasi",72000,4.4,4349,6,09:00,18:00,1,1,1,9.3,-6.207618,106.967667,Ya,approved
+D163,Pantai Walakiri,Nusa Tenggara Timur,Kab. Sumba Timur,Alam,Pantai/Bahari,56000,4.2,1823,6,00:00,23:59,0,1,1,10.8,-9.439401,120.972007,Ya,approved
+D164,Danau Biru Singkawang,Kalimantan Barat,Singkawang,Alam,"Danau, fotografi",21000,4.5,2344,6,07:00,17:00,1,0,0,6.8,0.433015,111.349925,Ya,approved
+D165,Bukit Kelam,Kalimantan Barat,Sintang,Alam,"Pegunungan, alam",41000,4.5,4494,10,06:00,16:00,0,1,1,2.1,,110.919057,Ya,approved
+D166,Wisata Sungai Koran,Kalimantan Tengah,Palangka Raya,Alam,"Wisata sungai, ekowisata",111000,4.4,3394,8,06:00,17:00,1,1,1,13.9,-1.232917,111.563666,Ya,approved
+D167,Dunia Fantasi (Dufan),DKI Jakarta,Jakarta Utara,Buatan,Taman hiburan,42000,4.7,2739,5,06:00,21:00,1,1,0,11.7,-6.214379,106.884105,Ya,approved
+D168,Waduk Jatiluhur,Jawa Barat,Kabupaten Purwakarta,Buatan,"Alam, Rekreasi",82000,4.7,2400,6,09:00,18:00,1,1,0,8.0,-6.886734,108.332972,Ya,approved
+D169,Kampung Wisata Condet,DKI Jakarta,Jakarta Timur,Budaya,"Budaya, edukasi",75000,4.2,1507,7,08:00,21:00,1,1,1,14.3,-6.103692,106.942482,Ya,approved
+D170,MUSEUM LAYANG-LAYANG INDONESIA,DKI Jakarta,Jakarta Selatan,Sejarah,"Museum, edukasi",0,4.0,430,3,06:00,17:00,0,1,0,98.2,-6.297482,106.724733,Ya,approved
+D171,Rumah Radakng,Kalimantan Barat,Pontianak,Budaya,"Budaya, edukasi",7000,4.3,27,2,07:00,21:00,0,1,1,31.1,-1.113203,109.979414,Tidak,draft
+D172,Camp Leakey,Kalimantan Tengah,kawasan Tanjung Puting,Budaya,"Konservasi, edukasi satwa",26000,3.9,377,5,06:00,21:00,0,0,0,93.4,-2.649315,112.484381,Tidak,draft
+D173,Situ Patenggang,Jawa Barat,Kabupaten Bandung,Alam,Alam,57000,4.5,1184,6,07:00,17:00,1,1,1,10.6,-7.296024,107.997508,Ya,approved
+D174,Tugu Khatulistiwa,Kalimantan Barat,Pontianak,Sejarah,"Sejarah, edukasi",0,4.1,110,0,09:00,17:00,1,0,1,66.5,1.244455,109.579636,Ya,approved
+D175,Desa Budaya Pampang,Kalimantan Timur,Samarinda,Budaya,"Budaya, edukasi",65000,4.5,1292,4,08:00,18:00,1,1,1,12.5,-0.73819,116.384997,Ya,approved
+D176,Air Terjun Haratai,Kalimantan Selatan,Hulu Sungai Selatan,Alam,"Air terjun, petualangan",72000,4.6,866,7,08:00,16:00,1,1,1,10.5,-2.767735,115.528953,Ya,approved
+D177,Pantai Indah Tanjung Aru,Kalimantan Utara,"Sebatik Timur, Nunukan",Buatan,"Pantai, rekreasi",7000,4.2,119,3,06:00,17:00,1,1,0,39.0,3.020626,116.670142,Ya,approved
+D178,Gunung Bukit Raya,Kalimantan Tengah,Kabupaten Katingan,Alam,"Gunung, pendakian, petualangan",10000,3.9,157,4,08:00,16:00,0,0,0,52.2,-0.741061,112.932448,Tidak,pending
+D179,Alun-alun Pancasila,Jawa Tengah,Kota Salatiga,Alam,Taman Kota,17000,3.7,19,4,08:00,18:00,1,1,0,34.4,-7.139002,110.450053,Ya,approved
+D180,Museum Pengkhianatan PKI,DKI Jakarta,Jakarta Timur,Sejarah,"Museum, sejarah",0,4.3,104,1,09:00,21:00,1,1,1,54.9,-6.212436,106.922635,Ya,approved
+D181,Pantai Maimol,Nusa Tenggara Timur,Kab. Alor,Alam,Pantai/Bahari,16000,4.9,1056,1,09:00,18:00,1,1,0,54.2,-8.970966,120.2321,Ya,approved
+D182,Candi Sukuh,Jawa Tengah,Kab. Karanganyar,Sejarah,Sejarah/Hindu,82000,4.4,,6,09:00,22:00,1,1,0,18.2,-7.100132,109.511541,Ya,approved
+D183,Gedung Sate,Jawa Barat,Kota Bandung,Sejarah,"Sejarah, Budaya",11000,4.0,30,5,07:00,22:00,1,1,0,29.6,-6.367309,106.538151,Ya,approved
+D184,Sea World Ancol,DKI Jakarta,Jakarta Utara,Budaya,"Edukasi, konservasi laut",73000,4.5,824,7,06:00,17:00,1,1,1,7.2,-6.315902,106.844986,Tidak,pending
+D185,Curug Gomblang,Jawa Tengah,Kab. Banyumas,Alam,Air Terjun,36000,,1285,6,00:00,23:59,1,1,0,4.1,,109.345089,Ya,approved
+D186,Taman Wisata Alam Camplong,Nusa Tenggara Timur,Kab. Kupang,Alam,Gunung/Bukit/ Hutan,0,3.7,72,2,06:00,21:00,1,0,0,22.2,-8.919912,122.084134,Tidak,pending
+D187,Siring Sungai Martapura,Kalimantan Selatan,Banjarmasin,Alam,"Taman kota, sungai",7000,3.3,148,3,08:00,17:00,1,0,0,15.1,-2.686775,115.96918,Ya,approved
+D188,Bukit Bangkirai,Kalimantan Timur,Kutai Kartanegara,Alam,"Hutan, ekowisata",9000,4.2,45,3,08:00,17:00,1,0,0,0.5,-0.504099,116.521692,Ya,approved
+D189,Buperta Cibubur,DKI Jakarta,Jakarta Timur,Buatan,"Alam, rekreasi",132000,4.5,262,7,07:00,17:00,1,1,1,12.3,-6.280152,106.788253,Ya,approved
+D190,Pantai Tarimbang,Nusa Tenggara Timur,Kab. Sumba Timur,Alam,Pantai/Bahari,9000,4.5,230,2,00:00,23:59,0,1,0,91.6,-9.094509,123.756518,Ya,approved
+D191,Taman Digulis,Kalimantan Barat,,Sejarah,"Taman kota, sejarah",26000,4.6,564,6,09:00,22:00,1,1,0,13.9,-1.148961,110.491795,Ya,approved
+D192,Taka Makassar,Nusa Tenggara Timur,Kab. Manggarai Barat,Alam,Pulau & Spot Selam/Snorkeli ng,21000,4.1,95,3,06:00,16:00,0,1,0,74.7,-9.86414,124.542622,Tidak,rejected
+D193,Gua Lie Madira,Nusa Tenggara Timur,Kab. Sabu Raijua,Alam,Gua,28000,4.2,247,2,06:00,16:00,1,0,0,98.4,-8.368454,120.947402,Ya,approved
+D194,Taman Ayodia,DKI Jakarta,Jakarta Selatan,Buatan,"Taman kota, rekreasi",0,4.7,576,6,07:00,16:00,1,0,1,5.5,-6.304498,106.840094,Ya,approved
+D195,Makam Ki Ageng Selo,Jawa Tengah,Kab. Grobogan,Religi,Religi (Islam),70000,4.6,1014,6,,16:00,1,1,0,3.0,-6.634789,109.225739,Ya,approved
+D196,Pulau Sangalaki,Kalimantan Timur,Berau,Alam,"Pulau, konservasi laut",9000,4.0,73,1,09:00,18:00,1,1,1,29.1,0.932317,115.519922,Tidak,pending
+D197,Pasar Terapung Muara Kuin,Kalimantan Selatan,Banjarmasin,Budaya,"Budaya, wisata sungai",3000,4.3,120,1,07:00,18:00,1,1,0,95.7,-2.313485,114.701681,Ya,approved
+D198,Bukit Laindeha,Nusa Tenggara Timur,Kab. Sumba Timur,Alam,Bukit & Savana,24000,5.0,141,3,08:00,16:00,0,1,0,93.2,-8.531989,122.4707,Ya,approved
+D199,Candi Prambanan,Jawa Tengah,Kab. Klaten,Sejarah,Sejarah,3000,4.5,61,4,06:00,21:00,1,1,1,24.1,-7.353175,109.760328,Ya,approved
