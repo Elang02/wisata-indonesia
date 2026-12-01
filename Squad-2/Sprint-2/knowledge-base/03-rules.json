@@ -1,18 +1,17 @@
 {
   "meta": {
     "name": "KB Kelayakan Mitra dan Anti-Duplikasi Lokasi",
-    "kb_version": "5.0.0",
     "project": "NusantaraGo",
     "squad": "Squad 2 - Mitra KYC & E-Ticketing",
     "sprint": 2,
     "issue": "#7 Anti-Duplikasi Haversine 500 m & Antrean Kurasi Admin",
     "milestone": "P11 M1 Sistem Berbasis Pengetahuan & Mesin Inferensi",
-    "description": "Basis pengetahuan IF-THEN untuk kurasi pengajuan destinasi oleh admin. Keluaran KB punya dua field terpisah: rekomendasi (SETUJUI, REVISI, TOLAK) dan status_tindak_lanjut (MENUNGGU_KURASI, MENUNGGU_VERIFIKASI_MITRA). Status tindak lanjut adalah status antrean atau penahanan, bukan rekomendasi. Keduanya bukan status database dan keputusan akhir ada di admin. KB hanya membaca partners.is_verified sebagai syarat dan tidak mengubahnya, serta tidak mengubah destinations.status. Verifikasi mitra, kurasi destinasi, dan antrean kurasi adalah tiga status yang terpisah.",
+    "description": "Basis pengetahuan IF-THEN untuk rekomendasi kurasi admin (SETUJUI, REVISI, TOLAK) berdasarkan kelengkapan dokumen mitra dan jarak lokasi destinasi. Rekomendasi KB bukan status database. Keputusan akhir ada di admin.",
     "inference": "forward-chaining",
     "certainty_factor": "biner: setiap aturan cf = 1.0 dan tidak ada penggabungan CF",
     "working_memory": "kumpulan fakta masukan dan kesimpulan yang dicatat berurutan oleh engine",
-    "closed_world": "kesimpulan turunan yang tidak terbentuk dianggap tidak terpenuhi, dan checklist dokumen yang tidak diisi dibaca sebagai dokumen belum diunggah. partner_type, status_verifikasi_mitra, jarak_terdekat_m, serta penerapan NIB dan SK Pokdarwis untuk Attraction wajib terisi dan divalidasi sebelum inferensi, masukan yang tidak valid ditolak",
-    "evaluation_order": "urut ID naik, diulang sampai tidak ada aturan baru menyala. R12 membaca dokumen_lengkap dengan operator ne sehingga R5 dan R6 harus ber-ID lebih kecil. engine_test.py memeriksa bahwa penghasil setiap fakta selalu ber-ID lebih kecil daripada pembacanya",
+    "assumption": "closed-world: fakta yang tidak terbentuk dianggap tidak terpenuhi",
+    "evaluation_order": "urut ID naik, diulang sampai tidak ada aturan baru menyala. R13 membaca dokumen_lengkap dengan operator ne sehingga harus setelah R5",
     "operators": [
       "eq",
       "ne",
@@ -20,118 +19,8 @@
       "gt",
       "in"
     ],
-    "distance_convention": "jarak_terdekat_m dibulatkan 1 desimal, dihitung ke destinasi approved atau pending (KT3). Isi 999999 jika belum ada destinasi pembanding",
-    "decision_unit": "R1 sampai R6 menilai kelengkapan dokumen mitra. R7 sampai R15 menilai satu pengajuan destinasi. dokumen_lengkap adalah prasyarat SETUJUI (R13) dan bukan status verifikasi mitra"
-  },
-  "output_structure": {
-    "rekomendasi": {
-      "nilai": [
-        "SETUJUI",
-        "REVISI",
-        "TOLAK"
-      ],
-      "keterangan": "Saran KB bagi admin. Kosong (null) jika KB menahan pengajuan lewat status_tindak_lanjut"
-    },
-    "status_tindak_lanjut": {
-      "nilai": [
-        "MENUNGGU_KURASI",
-        "MENUNGGU_VERIFIKASI_MITRA"
-      ],
-      "keterangan": "Status antrean atau penahanan. Bukan rekomendasi dan bukan keputusan. Kosong (null) jika KB memberi rekomendasi"
-    },
-    "cakupan": {
-      "nilai": [
-        "pengajuan_destinasi",
-        "dokumen_mitra"
-      ]
-    },
-    "akun_mitra_terdampak": {
-      "nilai": [
-        false
-      ],
-      "keterangan": "false berarti partners.is_verified tidak diubah oleh keluaran KB"
-    },
-    "invarian": "Setiap aturan akhir mengisi tepat satu dari rekomendasi atau status_tindak_lanjut. Aturan akhir yang mengisi rekomendasi: R9, R10, R12, R13, R15. Aturan akhir yang mengisi status_tindak_lanjut: R8, R14. Tidak ada aturan yang memberi nilai status_tindak_lanjut pada field rekomendasi"
-  },
-  "ketentuan_operasional": [
-    {
-      "id": "KT1",
-      "judul": "Syarat dokumen per tipe mitra",
-      "isi": "Attraction: KTP penanggung jawab dan Bukti Hak Pengelolaan atau Izin Objek Wisata selalu wajib. NIB wajib jika ditetapkan berlaku, SK Pokdarwis wajib jika ditetapkan berlaku (dikelola Kelompok Sadar Wisata). tour_agent, accommodation, dan transport: KTP penanggung jawab, NIB, dan izin usaha sesuai kategori (perjalanan wisata, akomodasi, angkutan wisata) selalu wajib"
-    },
-    {
-      "id": "KT2",
-      "judul": "Penerapan NIB dan SK Pokdarwis pada Attraction",
-      "isi": "Mitra menyatakan penerapannya pada formulir dokumen KYC, lalu reviewer menetapkan nilai akhir ya atau tidak pada checklist. Nilai itu wajib terisi sebelum KB dijalankan. Dokumen yang ditetapkan tidak berlaku diabaikan, dokumen yang ditetapkan berlaku wajib valid"
-    },
-    {
-      "id": "KT3",
-      "judul": "Destinasi pembanding jarak",
-      "isi": "Jarak dihitung ke destinasi berstatus approved atau pending, tidak termasuk yang rejected dan tidak termasuk pengajuan itu sendiri. Jika belum ada pembanding, jarak_terdekat_m diisi 999999"
-    },
-    {
-      "id": "KT4",
-      "judul": "Tipe mitra yang boleh mengajukan destinasi",
-      "isi": "Keempat partner_type (attraction, tour_agent, accommodation, transport) boleh mengajukan destinasi. Perbedaannya hanya pada syarat dokumen (KT1)"
-    },
-    {
-      "id": "KT5",
-      "judul": "Verifikasi mitra sebagai syarat persetujuan",
-      "isi": "Pengajuan destinasi hanya direkomendasikan SETUJUI jika partners.is_verified = verified. Jika pending, pengajuan ditahan dengan status_tindak_lanjut MENUNGGU_VERIFIKASI_MITRA. Jika rejected, pengajuan direkomendasikan TOLAK. KB hanya membaca partners.is_verified dan tidak pernah mengubahnya"
-    },
-    {
-      "id": "KT6",
-      "judul": "Arti REVISI",
-      "isi": "REVISI berarti pengajuan atau dokumen dikembalikan ke mitra untuk diperbaiki dan destinations.status tetap pending. Keputusan KYC atas akun mitra tetap VERIFIED atau REJECTED oleh reviewer, dan REVISI tidak mengubahnya"
-    },
-    {
-      "id": "KT7",
-      "judul": "Pencatatan data kurasi",
-      "isi": "Checklist dokumen, penetapan penerapan NIB dan SK, tanda POTENTIAL_DUPLICATE, dan status antrean kurasi dicatat sebagai data kurasi yang terpisah dari tabel partners dan destinations Sprint 1. Kolom tabel Sprint 1 tidak berubah"
-    },
-    {
-      "id": "KT8",
-      "judul": "Sumber status verifikasi mitra",
-      "isi": "KB memakai partners.is_verified sebagai satu-satunya status verifikasi mitra. users.kyc_status tidak dibaca KB"
-    },
-    {
-      "id": "KT9",
-      "judul": "Urutan penilaian",
-      "isi": "KB menilai lokasi lebih dulu (R7 sampai R11), lalu kelengkapan dokumen (R12), lalu verifikasi mitra (R13 sampai R15). Satu pengajuan menghasilkan tepat satu keluaran akhir"
-    }
-  ],
-  "document_requirements": {
-    "attraction": {
-      "selalu_wajib": [
-        "KTP penanggung jawab",
-        "Bukti Hak Pengelolaan atau Izin Objek Wisata"
-      ],
-      "wajib_jika_berlaku": {
-        "NIB": "nib_diperlukan = ya",
-        "SK Pokdarwis": "sk_pokdarwis_diperlukan = ya"
-      }
-    },
-    "tour_agent": {
-      "selalu_wajib": [
-        "KTP penanggung jawab",
-        "NIB",
-        "Izin usaha perjalanan wisata"
-      ]
-    },
-    "accommodation": {
-      "selalu_wajib": [
-        "KTP penanggung jawab",
-        "NIB",
-        "Izin usaha penyediaan akomodasi"
-      ]
-    },
-    "transport": {
-      "selalu_wajib": [
-        "KTP penanggung jawab",
-        "NIB",
-        "Izin usaha angkutan wisata"
-      ]
-    }
+    "distance_convention": "jarak_terdekat_m dibulatkan 1 desimal. Isi 999999 jika belum ada destinasi pembanding",
+    "decision_unit": "R1 sampai R6 bekerja pada dokumen akun mitra. R7 sampai R14 bekerja pada pengajuan destinasi"
   },
   "sources": {
     "S1": "P11 Pertemuan 11 DSS.SIP117 (tabel tugas Squad 2), dennyjcs.com/dss/pertemuan-11.html",
@@ -141,8 +30,7 @@
     "S5": "Sprint 1: mitra-destination_tickets-database/erd/README.md dan erd-nusantarago-mitra-tiket.png (tabel destinations, coordinates POINT, status)",
     "S6": "Sprint 1: schema.sql dan mitra-destination_tickets-schema.md (partners, partner_type, legal_doc_url, is_verified)",
     "S7": "Diskusi tim Squad 2: syarat dokumen berbeda per kategori mitra",
-    "S8": "Diskusi tim Squad 2: duplikat terkonfirmasi hanya menolak pengajuan destinasi, bukan akun mitra",
-    "S9": "Ketentuan operasional kurasi Sprint 2 (KT1 sampai KT9), disusun Squad 2 untuk melengkapi Issue #7 di atas dasar Sprint 1"
+    "S8": "Diskusi tim Squad 2: duplikat terkonfirmasi hanya menolak pengajuan destinasi, bukan akun mitra"
   },
   "sprint1_reference": {
     "partner_type": [
@@ -166,8 +54,8 @@
       "verified",
       "rejected"
     ],
-    "legal_doc_url": "satu kolom TEXT NULL untuk lokasi dokumen legalitas. Rincian per dokumen dicatat pada checklist reviewer (KT7)",
-    "destinations_dari_erd": {
+    "legal_doc_url": "satu kolom TEXT yang boleh NULL, tidak memisahkan KTP, NIB, dan SK",
+    "destinations": {
       "fields": [
         "submitted_by_user_id",
         "managed_by_partner_id",
@@ -176,48 +64,31 @@
         "address",
         "status (pending, approved, rejected)"
       ],
-      "note": "didefinisikan di ERD dan README Sprint 1"
+      "sumber": "ERD dan README Sprint 1"
     },
-    "tabel_di_schema_sql": [
-      "partners",
-      "destination_tickets"
-    ],
-    "keputusan_reviewer_di_wireflow": [
+    "reviewer_decisions_in_wireflow": [
       "VERIFIED",
       "REJECTED"
     ]
   },
+  "definisi_status": {
+    "status_antrean_kurasi": "masukan KB. Hasil tinjauan admin atas pengajuan yang ditandai POTENTIAL_DUPLICATE: belum_ditinjau, bukan_duplikat, duplikat_terkonfirmasi, atau perlu_bukti",
+    "rekomendasi": "keluaran KB. SETUJUI, REVISI, dan TOLAK adalah saran keputusan. MENUNGGU_KURASI berarti KB belum memberi keputusan karena pengajuan menunggu admin",
+    "status_database": "partners.is_verified (pending, verified, rejected) dan destinations.status (pending, approved, rejected) adalah status di database dan hanya diubah oleh admin"
+  },
   "facts_input": {
     "partner_type": {
       "tipe": "teks",
-      "nilai": "attraction | tour_agent | accommodation | transport",
-      "asal": "partners.partner_type"
-    },
-    "status_verifikasi_mitra": {
-      "tipe": "teks",
-      "nilai": "pending | verified | rejected",
-      "asal": "partners.is_verified",
-      "keterangan": "Hanya dibaca KB sebagai syarat persetujuan. Tidak pernah diubah KB"
+      "nilai": "attraction, tour_agent, accommodation, transport",
+      "asal": "partners.partner_type (Sprint 1)"
     },
     "nib_diperlukan": {
-      "tipe": "teks",
-      "nilai": "ya | tidak",
-      "asal": "checklist reviewer, berdasarkan pernyataan mitra pada formulir dokumen KYC",
-      "keterangan": "Wajib terisi untuk Attraction. Tipe lain tidak memakainya",
-      "nilai_valid": [
-        "ya",
-        "tidak"
-      ]
+      "tipe": "boolean",
+      "asal": "penanda (jika berlaku) pada NIB di wireflow, diisi reviewer"
     },
     "sk_pokdarwis_diperlukan": {
-      "tipe": "teks",
-      "nilai": "ya | tidak",
-      "asal": "checklist reviewer, berdasarkan pernyataan mitra pada formulir dokumen KYC",
-      "keterangan": "Wajib terisi untuk Attraction (ya jika dikelola Kelompok Sadar Wisata). Tipe lain tidak memakainya",
-      "nilai_valid": [
-        "ya",
-        "tidak"
-      ]
+      "tipe": "boolean",
+      "asal": "penanda (jika berlaku) pada SK Pokdarwis, yaitu jika dikelola Kelompok Sadar Wisata, diisi reviewer"
     },
     "ktp_diunggah": {
       "tipe": "boolean",
@@ -235,12 +106,11 @@
       "tipe": "boolean",
       "asal": "checklist reviewer"
     },
-    "izin_operasional_diunggah": {
+    "izin_pengelolaan_diunggah": {
       "tipe": "boolean",
-      "asal": "checklist reviewer",
-      "keterangan": "Attraction: Bukti Hak Pengelolaan atau Izin Objek Wisata. tour_agent, accommodation, transport: izin usaha sesuai kategori"
+      "asal": "checklist reviewer"
     },
-    "izin_operasional_lolos_periksa": {
+    "izin_pengelolaan_lolos_periksa": {
       "tipe": "boolean",
       "asal": "checklist reviewer"
     },
@@ -254,15 +124,19 @@
     },
     "jarak_terdekat_m": {
       "tipe": "angka",
-      "asal": "Haversine dari destinations.coordinates ke destinasi pembanding (KT3)"
+      "asal": "Haversine dari destinations.coordinates (ERD Sprint 1)"
     },
     "status_antrean_kurasi": {
       "tipe": "teks",
-      "nilai": "belum_ditinjau | bukan_duplikat | duplikat_terkonfirmasi | perlu_bukti",
-      "asal": "diisi admin kurator",
-      "keterangan": "Dibaca hanya jika lokasi ditandai POTENTIAL_DUPLICATE. Jika kosong, R7 mengisinya dengan belum_ditinjau"
+      "nilai": "belum_ditinjau, bukan_duplikat, duplikat_terkonfirmasi, perlu_bukti",
+      "asal": "diisi admin kurator saat meninjau potensi duplikat"
     }
   },
+  "asumsi_desain": [
+    "Kelengkapan dokumen dinilai dari checklist reviewer (ktp_diunggah, ktp_lolos_periksa, dan seterusnya) karena Sprint 1 hanya menyimpan satu legal_doc_url.",
+    "KTP penanggung jawab dan bukti hak pengelolaan atau izin objek wisata dibaca sebagai dokumen wajib Attraction karena tidak bertanda jika berlaku di wireflow. Penanda nib_diperlukan dan sk_pokdarwis_diperlukan diisi reviewer.",
+    "Jarak dihitung terhadap destinasi yang sudah ada di tabel destinations (ERD Sprint 1)."
+  ],
   "rules": [
     {
       "id": "R1",
@@ -316,29 +190,28 @@
     },
     {
       "id": "R3",
-      "name": "Izin pengelolaan atau izin usaha valid",
+      "name": "Bukti hak pengelolaan atau izin objek wisata valid",
       "type": "antara",
       "all": [
         {
-          "fact": "izin_operasional_diunggah",
+          "fact": "izin_pengelolaan_diunggah",
           "op": "eq",
           "value": true
         },
         {
-          "fact": "izin_operasional_lolos_periksa",
+          "fact": "izin_pengelolaan_lolos_periksa",
           "op": "eq",
           "value": true
         }
       ],
       "then": {
-        "izin_operasional_valid": true
+        "izin_pengelolaan_valid": true
       },
       "cf": 1.0,
       "sources": [
-        "S4",
-        "S9"
+        "S4"
       ],
-      "explain": "Izin sesuai kategori mitra sudah diunggah dan lolos pemeriksaan reviewer: bukti hak pengelolaan atau izin objek wisata untuk Attraction, izin usaha untuk tour_agent, accommodation, dan transport"
+      "explain": "Bukti hak pengelolaan atau izin objek wisata sudah diunggah dan lolos pemeriksaan reviewer"
     },
     {
       "id": "R4",
@@ -381,7 +254,7 @@
           "value": true
         },
         {
-          "fact": "izin_operasional_valid",
+          "fact": "izin_pengelolaan_valid",
           "op": "eq",
           "value": true
         },
@@ -389,22 +262,13 @@
           "any": [
             {
               "fact": "nib_diperlukan",
-              "op": "eq",
-              "value": "tidak"
+              "op": "ne",
+              "value": true
             },
             {
-              "all": [
-                {
-                  "fact": "nib_diperlukan",
-                  "op": "eq",
-                  "value": "ya"
-                },
-                {
-                  "fact": "nib_valid",
-                  "op": "eq",
-                  "value": true
-                }
-              ]
+              "fact": "nib_valid",
+              "op": "eq",
+              "value": true
             }
           ]
         },
@@ -412,22 +276,13 @@
           "any": [
             {
               "fact": "sk_pokdarwis_diperlukan",
-              "op": "eq",
-              "value": "tidak"
+              "op": "ne",
+              "value": true
             },
             {
-              "all": [
-                {
-                  "fact": "sk_pokdarwis_diperlukan",
-                  "op": "eq",
-                  "value": "ya"
-                },
-                {
-                  "fact": "sk_pokdarwis_valid",
-                  "op": "eq",
-                  "value": true
-                }
-              ]
+              "fact": "sk_pokdarwis_valid",
+              "op": "eq",
+              "value": true
             }
           ]
         }
@@ -439,13 +294,14 @@
       "sources": [
         "S1",
         "S2",
-        "S4"
+        "S4",
+        "S7"
       ],
-      "explain": "KTP dan izin pengelolaan valid. NIB dan SK Pokdarwis wajib valid jika ditetapkan berlaku, dan diabaikan jika ditetapkan tidak berlaku"
+      "explain": "KTP dan bukti pengelolaan valid, NIB valid jika berlaku, SK Pokdarwis valid jika berlaku"
     },
     {
       "id": "R6",
-      "name": "Dokumen tour_agent, accommodation, dan transport lengkap",
+      "name": "Syarat dokumen belum ditentukan",
       "type": "antara",
       "all": [
         {
@@ -456,32 +312,18 @@
             "accommodation",
             "transport"
           ]
-        },
-        {
-          "fact": "ktp_valid",
-          "op": "eq",
-          "value": true
-        },
-        {
-          "fact": "nib_valid",
-          "op": "eq",
-          "value": true
-        },
-        {
-          "fact": "izin_operasional_valid",
-          "op": "eq",
-          "value": true
         }
       ],
       "then": {
-        "dokumen_lengkap": true
+        "syarat_dokumen_status": "belum_ditentukan"
       },
       "cf": 1.0,
       "sources": [
-        "S7",
-        "S9"
+        "S4",
+        "S6",
+        "S7"
       ],
-      "explain": "KTP, NIB, dan izin usaha sesuai kategori mitra semuanya valid"
+      "explain": "Wireflow Sprint 1 hanya menggambarkan dokumen Attraction, sehingga syarat dokumen tipe mitra ini belum ditentukan"
     },
     {
       "id": "R7",
@@ -524,17 +366,16 @@
         }
       ],
       "then": {
-        "status_tindak_lanjut": "MENUNGGU_KURASI",
-        "cakupan": "pengajuan_destinasi",
-        "akun_mitra_terdampak": false
+        "rekomendasi": "MENUNGGU_KURASI",
+        "cakupan": "pengajuan_destinasi"
       },
       "cf": 1.0,
       "sources": [
         "S1",
         "S3"
       ],
-      "explain": "Potensi duplikat menunggu tinjauan admin. KB belum memberi rekomendasi dan pengajuan masuk antrean kurasi (status_tindak_lanjut)",
-      "db_hint": "Pengajuan destinasi tetap pending (destinations.status). Status antrean kurasi dicatat pada data kurasi, terpisah dari tabel Sprint 1. partners.is_verified tidak diubah"
+      "explain": "Potensi duplikat belum ditinjau admin. Belum ada keputusan",
+      "db_hint": "Pengajuan destinasi tetap berstatus pending (destinations.status pada ERD). Flag POTENTIAL_DUPLICATE dan status antrean dicatat sebagai fakta KB"
     },
     {
       "id": "R9",
@@ -565,7 +406,7 @@
         "S8"
       ],
       "explain": "Admin mengonfirmasi destinasi sama dengan yang sudah ada. Hanya pengajuan destinasi ini yang ditolak, akun mitra tidak terdampak",
-      "db_hint": "Admin dapat menolak pengajuan destinasi ini saja (destinations.status = rejected). partners.is_verified tidak diubah"
+      "db_hint": "Admin dapat menolak pengajuan destinasi ini saja (destinations.status = rejected pada ERD). partners.is_verified tidak berubah"
     },
     {
       "id": "R10",
@@ -585,16 +426,14 @@
       ],
       "then": {
         "rekomendasi": "REVISI",
-        "cakupan": "pengajuan_destinasi",
-        "akun_mitra_terdampak": false
+        "cakupan": "pengajuan_destinasi"
       },
       "cf": 1.0,
       "sources": [
-        "S3",
-        "S9"
+        "S3"
       ],
       "explain": "Admin meminta bukti lokasi tambahan untuk pengajuan destinasi ini",
-      "db_hint": "Pengajuan dikembalikan ke mitra untuk melengkapi bukti lokasi. destinations.status tetap pending. partners.is_verified tidak diubah"
+      "db_hint": "Pengajuan dikembalikan ke mitra untuk melengkapi bukti lokasi. destinations.status tetap pending sampai admin memutuskan"
     },
     {
       "id": "R11",
@@ -632,13 +471,46 @@
     },
     {
       "id": "R12",
-      "name": "Revisi dokumen mitra",
+      "name": "Setujui",
       "type": "akhir",
       "all": [
         {
           "fact": "lokasi_lolos",
           "op": "eq",
           "value": true
+        },
+        {
+          "fact": "dokumen_lengkap",
+          "op": "eq",
+          "value": true
+        }
+      ],
+      "then": {
+        "rekomendasi": "SETUJUI",
+        "cakupan": "pengajuan_destinasi"
+      },
+      "cf": 1.0,
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "explain": "Lokasi lolos dan dokumen lengkap",
+      "db_hint": "Admin dapat menyetujui: partners.is_verified = verified dan destinations.status = approved (ERD)"
+    },
+    {
+      "id": "R13",
+      "name": "Revisi dokumen Attraction",
+      "type": "akhir",
+      "all": [
+        {
+          "fact": "lokasi_lolos",
+          "op": "eq",
+          "value": true
+        },
+        {
+          "fact": "partner_type",
+          "op": "eq",
+          "value": "attraction"
         },
         {
           "fact": "dokumen_lengkap",
@@ -648,57 +520,20 @@
       ],
       "then": {
         "rekomendasi": "REVISI",
-        "cakupan": "dokumen_mitra",
-        "akun_mitra_terdampak": false
+        "cakupan": "dokumen_mitra"
       },
       "cf": 1.0,
       "sources": [
         "S1",
         "S2",
-        "S4",
-        "S9"
+        "S4"
       ],
-      "explain": "Lokasi lolos tetapi ada dokumen wajib yang belum valid. Dokumen dikembalikan ke mitra untuk dilengkapi",
-      "db_hint": "destinations.status tetap pending selama dokumen dilengkapi. partners.is_verified tidak diubah KB, nilainya ditentukan reviewer KYC secara terpisah"
-    },
-    {
-      "id": "R13",
-      "name": "Setujui pengajuan destinasi",
-      "type": "akhir",
-      "all": [
-        {
-          "fact": "lokasi_lolos",
-          "op": "eq",
-          "value": true
-        },
-        {
-          "fact": "dokumen_lengkap",
-          "op": "eq",
-          "value": true
-        },
-        {
-          "fact": "status_verifikasi_mitra",
-          "op": "eq",
-          "value": "verified"
-        }
-      ],
-      "then": {
-        "rekomendasi": "SETUJUI",
-        "cakupan": "pengajuan_destinasi",
-        "akun_mitra_terdampak": false
-      },
-      "cf": 1.0,
-      "sources": [
-        "S1",
-        "S2",
-        "S9"
-      ],
-      "explain": "Lokasi lolos, dokumen lengkap, dan mitra berstatus verified. Ini rekomendasi kurasi destinasi, bukan verifikasi akun mitra",
-      "db_hint": "Admin dapat menyetujui pengajuan destinasi ini saja (destinations.status = approved). partners.is_verified hanya dibaca sebagai syarat dan tidak diubah"
+      "explain": "Lokasi lolos tetapi ada dokumen Attraction yang belum valid",
+      "db_hint": "Dokumen dikembalikan ke mitra. Halaman reviewer Sprint 1 hanya memiliki VERIFIED dan REJECTED, sehingga partners.is_verified tetap pending sampai dokumen diperbaiki"
     },
     {
       "id": "R14",
-      "name": "Tahan pengajuan sampai mitra diverifikasi",
+      "name": "Periksa manual oleh admin",
       "type": "akhir",
       "all": [
         {
@@ -707,102 +542,22 @@
           "value": true
         },
         {
-          "fact": "dokumen_lengkap",
+          "fact": "syarat_dokumen_status",
           "op": "eq",
-          "value": true
-        },
-        {
-          "fact": "status_verifikasi_mitra",
-          "op": "eq",
-          "value": "pending"
+          "value": "belum_ditentukan"
         }
       ],
       "then": {
-        "status_tindak_lanjut": "MENUNGGU_VERIFIKASI_MITRA",
-        "cakupan": "pengajuan_destinasi",
-        "akun_mitra_terdampak": false
+        "rekomendasi": "MENUNGGU_KURASI",
+        "cakupan": "dokumen_mitra"
       },
       "cf": 1.0,
       "sources": [
         "S4",
-        "S6",
-        "S9"
+        "S6"
       ],
-      "explain": "Lokasi lolos dan dokumen lengkap, tetapi mitra masih berstatus pending. Pengajuan ditahan sampai reviewer KYC memutuskan verifikasi mitra. KB belum memberi rekomendasi",
-      "db_hint": "Pengajuan destinasi tetap pending (destinations.status) sampai reviewer KYC memutuskan verifikasi mitra. partners.is_verified hanya dibaca dan tidak diubah"
-    },
-    {
-      "id": "R15",
-      "name": "Tolak karena mitra ditolak verifikasi",
-      "type": "akhir",
-      "all": [
-        {
-          "fact": "lokasi_lolos",
-          "op": "eq",
-          "value": true
-        },
-        {
-          "fact": "dokumen_lengkap",
-          "op": "eq",
-          "value": true
-        },
-        {
-          "fact": "status_verifikasi_mitra",
-          "op": "eq",
-          "value": "rejected"
-        }
-      ],
-      "then": {
-        "rekomendasi": "TOLAK",
-        "cakupan": "pengajuan_destinasi",
-        "akun_mitra_terdampak": false
-      },
-      "cf": 1.0,
-      "sources": [
-        "S4",
-        "S6",
-        "S9"
-      ],
-      "explain": "Lokasi lolos dan dokumen lengkap, tetapi verifikasi KYC mitra berstatus rejected. Pengajuan destinasi ini tidak dapat disetujui",
-      "db_hint": "Admin dapat menolak pengajuan destinasi ini saja (destinations.status = rejected). partners.is_verified hanya dibaca dan tidak diubah"
+      "explain": "Lokasi lolos tetapi syarat dokumen tipe mitra ini belum ditentukan. KB tidak menyetujui atau menolak, pengajuan diperiksa admin secara manual",
+      "db_hint": "Admin memeriksa manual. Tidak ada penolakan atau persetujuan otomatis"
     }
-  ],
-  "separation": {
-    "partner_kyc": {
-      "field": "partners.is_verified",
-      "values": [
-        "pending",
-        "verified",
-        "rejected"
-      ],
-      "diputuskan_oleh": "reviewer KYC (VERIFIED atau REJECTED di halaman reviewer wireflow)",
-      "dibaca_kb": true,
-      "diubah_oleh_kb": false
-    },
-    "destination_curation": {
-      "field": "destinations.status",
-      "values": [
-        "pending",
-        "approved",
-        "rejected"
-      ],
-      "diputuskan_oleh": "admin kurator",
-      "dibaca_kb": false,
-      "diubah_oleh_kb": false
-    },
-    "antrean_kurasi": {
-      "field": "status_antrean_kurasi",
-      "values": [
-        "belum_ditinjau",
-        "bukan_duplikat",
-        "duplikat_terkonfirmasi",
-        "perlu_bukti"
-      ],
-      "diputuskan_oleh": "admin kurator",
-      "dibaca_kb": true,
-      "diubah_oleh_kb": false,
-      "catatan": "Satu-satunya nilai yang ditulis KB adalah default belum_ditinjau oleh R7 pada working memory, bukan pada data kurasi"
-    },
-    "aturan": "Persetujuan atau penolakan destinasi tidak otomatis memverifikasi atau menolak akun mitra, dan keputusan reviewer atas mitra tidak mengubah destinations.status. Setiap keluaran akhir membawa akun_mitra_terdampak = tidak, artinya partners.is_verified tidak diubah oleh KB"
-  }
+  ]
 }
