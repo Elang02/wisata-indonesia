@@ -1,0 +1,103 @@
+{
+  "contoh_keputusan_data_uji": [
+    {
+      "transaction_id": "TRX-NG-0093",
+      "booking_id": "BKG-2026-0093",
+      "bagian_data": "uji",
+      "payment_gateway": "Xendit",
+      "payment_method": "VA_BCA",
+      "gross_amount_idr": 1181504,
+      "risk_score": 0.0201,
+      "keputusan_escrow": "AUTO_APPROVE",
+      "label_aktual_is_fraud": 0
+    },
+    {
+      "transaction_id": "TRX-NG-0182",
+      "booking_id": "BKG-2026-0182",
+      "bagian_data": "uji",
+      "payment_gateway": "Midtrans",
+      "payment_method": "E_WALLET",
+      "gross_amount_idr": 767471,
+      "risk_score": 0.1813,
+      "keputusan_escrow": "AUTO_APPROVE",
+      "label_aktual_is_fraud": 0
+    },
+    {
+      "transaction_id": "TRX-NG-0045",
+      "booking_id": "BKG-2026-0045",
+      "bagian_data": "uji",
+      "payment_gateway": "Midtrans",
+      "payment_method": "VA_BCA",
+      "gross_amount_idr": 2435644,
+      "risk_score": 0.0429,
+      "keputusan_escrow": "AUTO_APPROVE",
+      "label_aktual_is_fraud": 0
+    },
+    {
+      "transaction_id": "TRX-NG-0207",
+      "booking_id": "BKG-2026-0207",
+      "bagian_data": "uji",
+      "payment_gateway": "Midtrans",
+      "payment_method": "CREDIT_CARD",
+      "gross_amount_idr": 7347961,
+      "risk_score": 0.6605,
+      "keputusan_escrow": "MANUAL_REVIEW",
+      "label_aktual_is_fraud": 1
+    },
+    {
+      "transaction_id": "TRX-NG-0042",
+      "booking_id": "BKG-2026-0042",
+      "bagian_data": "uji",
+      "payment_gateway": "Midtrans",
+      "payment_method": "VA_BCA",
+      "gross_amount_idr": 4417088,
+      "risk_score": 0.4001,
+      "keputusan_escrow": "MANUAL_REVIEW",
+      "label_aktual_is_fraud": 0
+    },
+    {
+      "transaction_id": "TRX-NG-0298",
+      "booking_id": "BKG-2026-0298",
+      "bagian_data": "uji",
+      "payment_gateway": "Midtrans",
+      "payment_method": "QRIS",
+      "gross_amount_idr": 3349492,
+      "risk_score": 0.6837,
+      "keputusan_escrow": "MANUAL_REVIEW",
+      "label_aktual_is_fraud": 1
+    },
+    {
+      "transaction_id": "TRX-NG-0221",
+      "booking_id": "BKG-2026-0221",
+      "bagian_data": "uji",
+      "payment_gateway": "Xendit",
+      "payment_method": "VA_MANDIRI",
+      "gross_amount_idr": 9974717,
+      "risk_score": 0.9511,
+      "keputusan_escrow": "AUTO_REJECT",
+      "label_aktual_is_fraud": 1
+    },
+    {
+      "transaction_id": "TRX-NG-0211",
+      "booking_id": "BKG-2026-0211",
+      "bagian_data": "uji",
+      "payment_gateway": "Midtrans",
+      "payment_method": "VA_MANDIRI",
+      "gross_amount_idr": 3478887,
+      "risk_score": 0.8257,
+      "keputusan_escrow": "AUTO_REJECT",
+      "label_aktual_is_fraud": 0
+    },
+    {
+      "transaction_id": "TRX-NG-0012",
+      "booking_id": "BKG-2026-0012",
+      "bagian_data": "uji",
+      "payment_gateway": "Xendit",
+      "payment_method": "QRIS",
+      "gross_amount_idr": 3278433,
+      "risk_score": 0.7673,
+      "keputusan_escrow": "AUTO_REJECT",
+      "label_aktual_is_fraud": 1
+    }
+  ]
+}
