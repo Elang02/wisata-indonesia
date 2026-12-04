@@ -1,33 +1,5 @@
 # Sprint 2 · Squad 1 — API Pencarian Geospasial ST_DWithin & Geotagging EXIF Foto
 
-**Issue #6** · Epic: Core Directory & Geospasial · 8 story points · Sprint 2 (24 Nov – 08 Des 2026)
-Squad 1 (Lead: Oda Kartika Nuringtyasanti) · Penanggung jawab: Anastasya Geovani Manurung dan Raden Roro Anindya Anggitoputri
-
-> Folder `../dss/` adalah pekerjaan Sprint 2 sebelumnya (basis pengetahuan DSS). Isinya tidak diubah.
-> Pekerjaan yang sesuai Issue ada di folder ini.
-
-## Yang diminta Issue (User Story)
-
-Sebagai wisatawan, saya ingin **mencari destinasi dalam radius tertentu dari posisi saya** dan **mengunggah destinasi baru ber-geotag**.
-
-| Skenario Issue | Yang dibangun | Penanggung jawab |
-|---|---|---|
-| 1. Query spasial ST_DWithin: `GET /api/v1/destinations/nearby` mengembalikan destinasi **urut jarak terdekat** | `src/nearby/`, `sql/`, tes nearby | **Anastasya** |
-| 2. Ekstraksi geotag EXIF: foto diunggah, **metadata GPS diekstrak otomatis ke koordinat peta** | `src/exif/`, foto uji, tes EXIF | **Roro** |
-
-## Pembagian tugas (supaya adil)
-
-| | Anastasya | Roro |
-|---|---|---|
-| Skenario Issue | 1 (nearby) | 2 (EXIF) |
-| Kode | kerangka server, koneksi DB, validasi parameter, query PostGIS, handler (≈ 190 baris) | pembaca EXIF JPEG, pemeriksa koordinat, handler unggah foto (≈ 300 baris) |
-| Data & SQL | `sql/seed_sample.sql`, `sql/test_nearby.sql` | `tools/make_fixtures.py` + 5 foto uji |
-| Tes | 12 tes otomatis + skrip tes PostGIS | 17 tes otomatis |
-| Dokumen | `README.md` ini, `README-anastasya.md`, update `Squad-1/README.md` | `README-roro.md`, `docs/komentar_issue_6.md` |
-| Bersama | `docs/PANDUAN-GIT.md` dibaca berdua; saling me-review PR satu sama lain | |
-
-Total baris: Anastasya ≈ 475, Roro ≈ 536. Bagian Roro lebih sedikit file tetapi lebih sulit (membaca format biner EXIF); bagian Anastasya punya pekerjaan database dan kerangka server. Keduanya sama-sama satu skenario Issue dan sama-sama punya tes sendiri.
-
 ## Struktur folder
 
 ```
@@ -120,9 +92,3 @@ Titik uji Stasiun Yogyakarta (`lat=-7.7889&lng=110.3633`). Jarak di bawah dihitu
 | Pantai Parangtritis | 26.583 m | 30 km |
 | Candi Borobudur | 26.720 m | 30 km |
 | Usulan Warga (status `pending`) | 145 m | **tidak pernah**, karena belum disetujui |
-
-## Apa yang sudah dan belum diverifikasi
-
-- **Sudah dijalankan:** 29 tes otomatis (parser EXIF dengan foto buatan Pillow dan EXIF big-endian buatan tangan; validasi; urutan argumen query; endpoint HTTP dengan database palsu).
-- **Belum dijalankan:** query SQL terhadap PostGIS sungguhan, karena lingkungan penyusunan tidak punya PostGIS. Jalankan `sql/test_nearby.sql` dan `test/nearby-postgis.integration.sh` di komputer kalian sebelum membuat PR, lalu tempel hasilnya di PR sebagai bukti.
-- Format foto yang didukung hanya JPEG. HEIC (iPhone) belum didukung; foto dari aplikasi Flutter sebaiknya dikirim sebagai JPEG.
