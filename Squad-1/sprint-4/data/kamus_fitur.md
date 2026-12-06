@@ -39,3 +39,24 @@ Model memakai tiga fitur: **rating, log_ulasan, harga_tiket** (sesuai ketentuan 
 ## Catatan keterbatasan
 - Label `terverifikasi` dibangkitkan dari aturan kualitas ditambah sekitar 8% noise (lihat kamus kolom Sprint 3), sehingga model sebagian "menebak ulang" aturan itu.
 - Pembagian hanya menghasilkan 59 data uji, jadi satu kesalahan prediksi mengubah akurasi sekitar 1,7 poin persentase. Hasil evaluasi perlu dibaca dengan hati-hati.
+
+## Catatan fitur "kunjungan"
+
+Ketentuan P13 menyebut fitur *rating × kunjungan × harga*. Data destinasi Sprint 3 **tidak memiliki kunjungan per destinasi**.
+Seluruh CSV di repo sudah diperiksa: satu-satunya kolom kunjungan ada di `Squad 4/Sprint-3/` (`kunjungan_wni`, `kunjungan_wna`, `total_kunjungan`),
+berupa deret harian 120 hari (1 Jun – 28 Sep 2026) untuk satu lokasi tanpa kolom destinasi, sehingga tidak bisa digabung ke 195 destinasi ini.
+
+Karena itu `jumlah_ulasan` dipakai sebagai **pengganti (proxy) kunjungan**, diubah dengan `log1p`. Alasannya: jumlah ulasan umumnya naik seiring jumlah pengunjung.
+Batasannya: ulasan bukan kunjungan sebenarnya (tidak semua pengunjung mengulas), jadi hasil model tidak boleh dibaca sebagai pengaruh kunjungan.
+
+Kontribusi tiap fitur (k = 3, data latih/uji yang sama; akurasi CV = validasi silang 5-lipat pada data latih):
+
+| Fitur yang dipakai | Akurasi CV | Akurasi uji | Presisi uji | Recall uji |
+|---|---|---|---|---|
+| rating + log_ulasan + harga (**dipakai**) | 0,764 | 0,746 | 0,767 | 0,868 |
+| tanpa log_ulasan (rating + harga) | 0,743 | 0,695 | 0,692 | 0,947 |
+| tanpa harga (rating + log_ulasan) | 0,720 | 0,729 | 0,750 | 0,868 |
+| tanpa rating (log_ulasan + harga) | 0,669 | 0,661 | 0,696 | 0,842 |
+
+Fitur pengganti kunjungan memberi tambahan akurasi uji sekitar 5 poin (0,695 → 0,746), jadi tidak sia-sia, tetapi selisih pada 59 data uji tetap kecil.
+Jika kelak tersedia data kunjungan per destinasi, ganti kolom `jumlah_ulasan` pada Fase 1 lalu jalankan ulang Fase 1 sampai 3. Penggantian ini perlu dikonfirmasi ke Squad Lead dan dosen.

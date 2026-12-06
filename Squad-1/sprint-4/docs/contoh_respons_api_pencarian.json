@@ -1,0 +1,198 @@
+{
+  "catatan": "Respons NYATA dari GET /api/v1/destinations/search (kode Squad-1/sprint-4/integrasi) terhadap PostgreSQL + PostGIS berisi data demo sql/02_seed_demo.sql. id destinasi dibuat acak per database, jadi akan berbeda saat dijalankan ulang. Paket berawalan [DEMO] dibuat untuk pengujian; satu-satunya paket asli Squad 3 adalah Ijen Midnight Trip 2D1N. Skor bagian_data=latih bersifat in-sample.",
+  "contoh_pantai": {
+    "data": [
+      {
+        "id": "9b2949e3-e8b3-418e-9141-f859e8ae8dc9",
+        "name": "Pantai Oetune",
+        "slug": "pantai-oetune",
+        "rating_avg": 4.6,
+        "review_count": 291,
+        "latitude": -9.053506,
+        "longitude": 121.133721,
+        "rekomendasi": {
+          "skor": 1,
+          "tingkat": "PRIORITAS",
+          "model_version": "knn-k3-2026-12",
+          "bagian_data": "latih"
+        },
+        "jumlah_paket": 0,
+        "paket": []
+      },
+      {
+        "id": "f73ea81e-0bc3-469e-a976-856d3b4b074b",
+        "name": "Pantai Angsana",
+        "slug": "pantai-angsana",
+        "rating_avg": 4.5,
+        "review_count": 1364,
+        "latitude": -2.773584,
+        "longitude": 115.082908,
+        "rekomendasi": {
+          "skor": 1,
+          "tingkat": "PRIORITAS",
+          "model_version": "knn-k3-2026-12",
+          "bagian_data": "latih"
+        },
+        "jumlah_paket": 0,
+        "paket": []
+      },
+      {
+        "id": "d6c721fd-a439-4e2a-88b4-021894b5638b",
+        "name": "Pantai Manggar Segarasari",
+        "slug": "pantai-manggar-segarasari",
+        "rating_avg": 4.5,
+        "review_count": 589,
+        "latitude": -0.888624,
+        "longitude": 115.882829,
+        "rekomendasi": {
+          "skor": 1,
+          "tingkat": "PRIORITAS",
+          "model_version": "knn-k3-2026-12",
+          "bagian_data": "uji"
+        },
+        "jumlah_paket": 2,
+        "paket": [
+          {
+            "package_id": "7a000000-0000-4000-8000-000000000003",
+            "title": "[DEMO] Balikpapan Coastal Hopping 1 Hari",
+            "package_type": "open_trip",
+            "duration_days": 1,
+            "min_pax": 2,
+            "max_pax": 10,
+            "base_price": 420000,
+            "partner_name": "Budi Tour & Travel"
+          },
+          {
+            "package_id": "7a000000-0000-4000-8000-000000000002",
+            "title": "[DEMO] Private Trip Balikpapan 2D1N",
+            "package_type": "private_trip",
+            "duration_days": 2,
+            "min_pax": 1,
+            "max_pax": 6,
+            "base_price": 1800000,
+            "partner_name": "Budi Tour & Travel"
+          }
+        ]
+      },
+      {
+        "id": "c87d93e4-f837-4b4e-9ae1-9abd0590053f",
+        "name": "Pantai Takisung",
+        "slug": "pantai-takisung",
+        "rating_avg": 4.4,
+        "review_count": 1996,
+        "latitude": -2.98047,
+        "longitude": 114.998878,
+        "rekomendasi": {
+          "skor": 1,
+          "tingkat": "PRIORITAS",
+          "model_version": "knn-k3-2026-12",
+          "bagian_data": "uji"
+        },
+        "jumlah_paket": 1,
+        "paket": [
+          {
+            "package_id": "7a000000-0000-4000-8000-000000000001",
+            "title": "[DEMO] Open Trip Pantai Takisung 1 Hari",
+            "package_type": "open_trip",
+            "duration_days": 1,
+            "min_pax": 2,
+            "max_pax": 15,
+            "base_price": 350000,
+            "partner_name": "Budi Tour & Travel"
+          }
+        ]
+      },
+      {
+        "id": "aec74972-4e53-4c43-8e71-58b91b71222b",
+        "name": "Pantai Carnaval Ancol",
+        "slug": "pantai-carnaval-ancol",
+        "rating_avg": 4.7,
+        "review_count": 6118,
+        "latitude": -6.348726,
+        "longitude": 106.717913,
+        "rekomendasi": {
+          "skor": 0.667,
+          "tingkat": "PRIORITAS",
+          "model_version": "knn-k3-2026-12",
+          "bagian_data": "uji"
+        },
+        "jumlah_paket": 1,
+        "paket": [
+          {
+            "package_id": "7a000000-0000-4000-8000-000000000004",
+            "title": "[DEMO] Jakarta Utara Day Trip",
+            "package_type": "open_trip",
+            "duration_days": 1,
+            "min_pax": 2,
+            "max_pax": 20,
+            "base_price": 250000,
+            "partner_name": "Budi Tour & Travel"
+          }
+        ]
+      },
+      {
+        "id": "49c6dca6-d101-4989-9e68-ea10ca37eb55",
+        "name": "Pantai Lamaru",
+        "slug": "pantai-lamaru",
+        "rating_avg": 3.6,
+        "review_count": 58,
+        "latitude": 0.530111,
+        "longitude": 117.695692,
+        "rekomendasi": {
+          "skor": 0.333,
+          "tingkat": "TIDAK_DITONJOLKAN",
+          "model_version": "knn-k3-2026-12",
+          "bagian_data": "uji"
+        },
+        "jumlah_paket": 1,
+        "paket": []
+      }
+    ],
+    "meta": {
+      "page": 1,
+      "limit": 20,
+      "total": 6,
+      "q": "pantai",
+      "ambang_prioritas": 0.5
+    }
+  },
+  "contoh_ijen": {
+    "data": [
+      {
+        "id": "33333333-3333-4333-8333-333333333333",
+        "name": "Kawah Ijen",
+        "slug": "kawah-ijen",
+        "rating_avg": null,
+        "review_count": 0,
+        "latitude": -8.0583,
+        "longitude": 114.2422,
+        "rekomendasi": {
+          "skor": null,
+          "tingkat": "BELUM_DINILAI",
+          "model_version": null,
+          "bagian_data": null
+        },
+        "jumlah_paket": 1,
+        "paket": [
+          {
+            "package_id": "77777777-7777-4777-8777-777777777777",
+            "title": "Ijen Midnight Trip 2D1N",
+            "package_type": "open_trip",
+            "duration_days": 2,
+            "min_pax": 2,
+            "max_pax": 12,
+            "base_price": 850000,
+            "partner_name": "Budi Tour & Travel"
+          }
+        ]
+      }
+    ],
+    "meta": {
+      "page": 1,
+      "limit": 20,
+      "total": 1,
+      "q": "ijen",
+      "ambang_prioritas": 0.5
+    }
+  }
+}

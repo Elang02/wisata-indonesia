@@ -57,12 +57,13 @@ Yang terbukti membedakan adalah batas 0,5 (skor ≥ 0,5: 77% layak, n = 43; skor
 | S1 | ≥ 0,5 | PRIORITAS | Tampil di atas (urut skor lalu rating) dan sertakan paket tur terkait |
 | S2 | < 0,5 | TIDAK_DITONJOLKAN | Urutkan di bawah, tanpa promosi paket |
 
-Contoh hasil pencarian "Pantai" ada di `docs/contoh_hasil_pencarian.json`. **Paket di contoh itu DUMMY** karena tabel `tour_packages` Squad 3 belum berisi data; di sistem nyata paket diambil lewat `package_items.destination_id → tour_packages`.
+Contoh hasil pencarian "Pantai" ada di `docs/contoh_hasil_pencarian.json`. Contoh ini hanya memperlihatkan penerapan aturan pada skor. Penggabungan dengan paket wisata (`package_items.destination_id → tour_packages`, Squad 3) ada di kode `integrasi/`, dengan catatan ketergantungan di `integrasi/README.md`.
 
 ### 7. Keterbatasan
 - Data **sintetis**; label `terverifikasi` dibangkitkan dari aturan kualitas ditambah sekitar 8% noise, sehingga angka membuktikan metode, bukan kualitas rekomendasi nyata.
 - Data uji hanya 59 baris; satu kesalahan mengubah akurasi sekitar 1,7 poin persentase.
-- Contoh pencarian memakai skor baris latih (in-sample) pada hasil teratas; kolom `bagian_data` di JSON menandainya.
+- `contoh_data_latih_dan_uji` memakai skor baris latih (in-sample) pada hasil teratas; kolom `bagian_data` menandainya, dan `contoh_data_uji` hanya memakai baris uji.
+- Fitur kunjungan diwakili `jumlah_ulasan` karena tidak ada data kunjungan per destinasi (lihat `data/kamus_fitur.md`).
 - Tiga fitur sesuai ketentuan dosen; atribut lain yang kuat di analisis Sprint 3 (mis. keberadaan foto) tidak dipakai model ini.
 
 ### Berkas (`Squad-1/sprint-4/`)
