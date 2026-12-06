@@ -45,7 +45,7 @@ Penjelasan lengkap tiap kolom: [`data/kamus_fitur.md`](data/kamus_fitur.md).
 
 - Skor ≥ 0,5: **77%** layak (n = 43). Skor < 0,5: **31%** layak (n = 16).
 - Yang terbukti membedakan adalah **batas 0,5**. Perbedaan skor 1,0 vs 0,67 tidak didukung data (75% vs 80%, n kecil), sehingga aturan dibuat **dua tingkat**, bukan tiga.
-- Ambang yang lebih ketat tidak membantu: pada k = 3, hanya menerima skor ≥ 0,75 membuat presisi 0,750 (tidak naik dari 0,767) dan recall turun dari 0,868 menjadi 0,553.
+- Ambang yang lebih ketat tidak membantu: pada k = 3, hanya menerima skor ≥ 0,75 membuat presisi 0,750 (21/28 dari tabel di atas, tidak naik dari 0,767 = 33/43) dan recall turun dari 0,868 (33/38) menjadi 0,553 (21/38).
 
 ### Aturan skor → tampilan (`docs/aturan_skor.json`)
 
@@ -55,18 +55,35 @@ Penjelasan lengkap tiap kolom: [`data/kamus_fitur.md`](data/kamus_fitur.md).
 | S2 | < 0,5 | TIDAK_DITONJOLKAN | Urutkan di bawah, tanpa promosi paket |
 
 ### Contoh hasil pencarian (`docs/contoh_hasil_pencarian.json`)
-Pencarian "Pantai" (26 destinasi cocok): tiga hasil teratas berskor 1,0 (PRIORITAS, dengan paket), dan satu hasil berskor 0,0 (TIDAK_DITONJOLKAN, tanpa paket) untuk memperlihatkan aturan S2. Setiap hasil memuat `destination_id`, skor, tingkat, dan daftar paket.
+Pencarian "Pantai", hanya destinasi `approved` (19 cocok), urut skor lalu rating. Ada dua contoh:
 
-**Paket pada contoh adalah DUMMY**, karena tabel `tour_packages` Squad 3 belum berisi data. Nama kolom mengikuti skema Squad 3 (`title`, `package_type`, `duration_days`, `base_price`). Di sistem nyata, paket diambil lewat relasi `package_items.destination_id → tour_packages`.
+- `contoh_data_latih_dan_uji`: semua baris. Tiga hasil teratas berasal dari data latih (skor in-sample), ditandai di `bagian_data`.
+- `contoh_data_uji`: **hanya baris uji** (4 destinasi approved: Takisung 1,0; Manggar Segarasari 1,0; Carnaval Ancol 0,667; Lamaru 0,333), sehingga skornya tidak pernah dilihat model saat berlatih. Pantai Lamaru berskor 0,333 (TIDAK_DITONJOLKAN) padahal berstatus approved: contoh nyata destinasi layak yang terlewat (FN) di bagian 4 komentar issue.
+
+Contoh ini hanya memperlihatkan penerapan aturan pada skor. Paket wisata tidak dibuat di notebook; penggabungan dengan paket ada di Fase 4.
 
 ### Keterbatasan
 - Data **sintetis**; label dibangkitkan dari aturan kualitas ditambah sekitar 8% noise, sehingga hasil membuktikan metode, bukan kualitas rekomendasi nyata.
 - Bukti ambang hanya berasal dari 59 data uji; selisih kecil antar-skor tidak bermakna secara statistik.
-- Contoh pencarian memakai skor baris `latih` (in-sample) pada tiga hasil teratas, jadi tampak lebih meyakinkan daripada kenyataannya. Kolom `bagian_data` di JSON menandai hal ini.
-
----
-
-## Isi folder bagian ini
+- Pada `contoh_data_latih_dan_uji`, tiga hasil teratas memakai skor baris `latih` (in-sample), jadi tampak lebih meyakinkan daripada kenyataannya. Kolom `bagian_data` menandai hal ini; `contoh_data_uji` tidak mengalami masalah itu.
+
+---
+
+## Fase 4 — Integrasi pencarian dan paket wisata (kode)
+
+Issue #16 meminta wisatawan melihat paket wisata saat mencari destinasi. Untuk itu dibuat endpoint
+`GET /api/v1/destinations/search` (Node.js + PostgreSQL) di `integrasi/`:
+
+- Query menggabungkan `destinations` dengan `tour_packages` lewat `package_items` (Squad 3), dan dengan tabel skor `destination_rekomendasi`.
+- Aturan skor Fase 3 dijalankan di kode: PRIORITAS di atas dengan paket, TIDAK_DITONJOLKAN di bawah tanpa paket (jumlahnya tetap diberitahukan), ambang dibaca dari `docs/aturan_skor.json`.
+- Hanya destinasi `approved` tampil. Tes: 27 tes lulus (22 unit, 5 integrasi terhadap PostGIS), cakupan 96%.
+
+Ketergantungan ke Squad 3: isi `tour_packages` baru satu paket contoh (Ijen Midnight Trip 2D1N). Paket lain pada demo berawalan `[DEMO]`.
+Langkah menjalankan, keterbatasan, dan contoh respons: `integrasi/README.md` dan `docs/contoh_respons_api_pencarian.json`.
+
+---
+
+## Isi folder bagian ini
 
 | Berkas | Fase | Keterangan |
 |---|---|---|
@@ -75,7 +92,9 @@ Pencarian "Pantai" (26 destinasi cocok): tiga hasil teratas berskor 1,0 (PRIORIT
 | `data/kamus_fitur.md` | 1 | Kamus fitur dan alasan preprocessing |
 | `notebooks/m3_fase3_aturan_pencarian_roro.ipynb` | 3 | Notebook Colab beserta output |
 | `docs/aturan_skor.json` | 3 | Aturan skor → tampilan |
-| `docs/contoh_hasil_pencarian.json` | 3 | Contoh hasil pencarian dengan paket (dummy) |
+| `docs/contoh_hasil_pencarian.json` | 3 | Contoh hasil pencarian (dari data latih dan data uji) |
+| `integrasi/` | 4 | Kode endpoint pencarian destinasi + paket, SQL, tes |
+| `docs/contoh_respons_api_pencarian.json` | 4 | Contoh respons nyata dari endpoint |
 
 ## Cara mengulang
-Buka notebook di Google Colab, pilih *Runtime > Run all*, lalu unggah berkas masukan (`destinasi_bersih.csv` untuk Fase 1, `skor_semua.csv` untuk Fase 3). Hasil identik karena `random_state` dikunci.
+Buka notebook di Google Colab, pilih *Runtime > Run all*, lalu unggah berkas masukan (`destinasi_bersih.csv` untuk Fase 1; `skor_semua.csv` dan `destinasi_bersih.csv` untuk Fase 3). Hasil identik karena `random_state` dikunci.

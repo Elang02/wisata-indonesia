@@ -1,78 +1,79 @@
 {
-  "query": "Pantai",
-  "jumlah_cocok": 26,
-  "hasil": [
-    {
-      "destination_id": "D181",
-      "nama": "Pantai Maimol",
-      "skor_rekomendasi": 1.0,
-      "tingkat": "PRIORITAS",
-      "bagian_data": "latih",
-      "paket": [
-        {
-          "title": "Open Trip Pantai Maimol 2H1M",
-          "package_type": "open_trip",
-          "duration_days": 2,
-          "base_price": 850000
-        },
-        {
-          "title": "Private Trip Pantai Maimol 1 Hari",
-          "package_type": "private_trip",
-          "duration_days": 1,
-          "base_price": 1500000
-        }
-      ]
-    },
-    {
-      "destination_id": "D126",
-      "nama": "Pantai Oetune",
-      "skor_rekomendasi": 1.0,
-      "tingkat": "PRIORITAS",
-      "bagian_data": "latih",
-      "paket": [
-        {
-          "title": "Open Trip Pantai Oetune 2H1M",
-          "package_type": "open_trip",
-          "duration_days": 2,
-          "base_price": 850000
-        },
-        {
-          "title": "Private Trip Pantai Oetune 1 Hari",
-          "package_type": "private_trip",
-          "duration_days": 1,
-          "base_price": 1500000
-        }
-      ]
-    },
-    {
-      "destination_id": "D060",
-      "nama": "Pantai Angsana",
-      "skor_rekomendasi": 1.0,
-      "tingkat": "PRIORITAS",
-      "bagian_data": "latih",
-      "paket": [
-        {
-          "title": "Open Trip Pantai Angsana 2H1M",
-          "package_type": "open_trip",
-          "duration_days": 2,
-          "base_price": 850000
-        },
-        {
-          "title": "Private Trip Pantai Angsana 1 Hari",
-          "package_type": "private_trip",
-          "duration_days": 1,
-          "base_price": 1500000
-        }
-      ]
-    },
-    {
-      "destination_id": "D027",
-      "nama": "Pantai Faularan",
-      "skor_rekomendasi": 0.0,
-      "tingkat": "TIDAK_DITONJOLKAN",
-      "bagian_data": "latih",
-      "paket": []
-    }
-  ],
-  "catatan": "Paket = DUMMY. Skor bagian_data 'latih' bersifat in-sample (optimistis). Ganti paket dengan relasi package_items.destination_id -> tour_packages."
+  "catatan": "Hanya destinasi approved. Pada contoh_data_latih_dan_uji, skor bagian_data 'latih' bersifat in-sample (optimistis); contoh_data_uji hanya memakai baris uji. Paket wisata ada di docs/contoh_respons_api_pencarian.json.",
+  "contoh_data_latih_dan_uji": {
+    "query": "Pantai",
+    "jumlah_cocok": 19,
+    "hasil": [
+      {
+        "destination_id": "D181",
+        "nama": "Pantai Maimol",
+        "skor_rekomendasi": 1.0,
+        "tingkat": "PRIORITAS",
+        "tampilan": "Tampilkan di atas (urut skor lalu rating) dan sertakan paket tur terkait",
+        "bagian_data": "latih"
+      },
+      {
+        "destination_id": "D126",
+        "nama": "Pantai Oetune",
+        "skor_rekomendasi": 1.0,
+        "tingkat": "PRIORITAS",
+        "tampilan": "Tampilkan di atas (urut skor lalu rating) dan sertakan paket tur terkait",
+        "bagian_data": "latih"
+      },
+      {
+        "destination_id": "D060",
+        "nama": "Pantai Angsana",
+        "skor_rekomendasi": 1.0,
+        "tingkat": "PRIORITAS",
+        "tampilan": "Tampilkan di atas (urut skor lalu rating) dan sertakan paket tur terkait",
+        "bagian_data": "latih"
+      },
+      {
+        "destination_id": "D129",
+        "nama": "Pantai Lamaru",
+        "skor_rekomendasi": 0.333,
+        "tingkat": "TIDAK_DITONJOLKAN",
+        "tampilan": "Urutkan di bawah, tanpa promosi paket",
+        "bagian_data": "uji"
+      }
+    ]
+  },
+  "contoh_data_uji": {
+    "query": "Pantai",
+    "jumlah_cocok": 4,
+    "hasil": [
+      {
+        "destination_id": "D123",
+        "nama": "Pantai Manggar Segarasari",
+        "skor_rekomendasi": 1.0,
+        "tingkat": "PRIORITAS",
+        "tampilan": "Tampilkan di atas (urut skor lalu rating) dan sertakan paket tur terkait",
+        "bagian_data": "uji"
+      },
+      {
+        "destination_id": "D067",
+        "nama": "Pantai Takisung",
+        "skor_rekomendasi": 1.0,
+        "tingkat": "PRIORITAS",
+        "tampilan": "Tampilkan di atas (urut skor lalu rating) dan sertakan paket tur terkait",
+        "bagian_data": "uji"
+      },
+      {
+        "destination_id": "D107",
+        "nama": "Pantai Carnaval Ancol",
+        "skor_rekomendasi": 0.667,
+        "tingkat": "PRIORITAS",
+        "tampilan": "Tampilkan di atas (urut skor lalu rating) dan sertakan paket tur terkait",
+        "bagian_data": "uji"
+      },
+      {
+        "destination_id": "D129",
+        "nama": "Pantai Lamaru",
+        "skor_rekomendasi": 0.333,
+        "tingkat": "TIDAK_DITONJOLKAN",
+        "tampilan": "Urutkan di bawah, tanpa promosi paket",
+        "bagian_data": "uji"
+      }
+    ]
+  }
 }
