@@ -117,9 +117,11 @@ Cakupan baris 96% (`node --test --experimental-test-coverage`). Tes sudah dicoba
 
 ## Apa yang sudah dan belum diverifikasi
 
-**Sudah:** semua SQL, pemuat skor, endpoint, dan 27 tes dijalankan terhadap PostgreSQL 16 + PostGIS 3.4 (Linux) dengan `schema.sql` Sprint 1 yang asli (tanpa baris `transaction_timeout`) dan DDL Squad 3.
+**Sudah:**
+- Semua SQL, pemuat skor, endpoint, dan 27 tes dijalankan terhadap PostgreSQL 16 + PostGIS 3.4 (Linux) dengan `schema.sql` Sprint 1 yang asli (tanpa baris `transaction_timeout`) dan DDL Squad 3.
+- Dijalankan juga di Windows dengan PostgreSQL 18 + PostGIS 3.7: 27 tes lulus (termasuk 5 tes integrasi), dan `GET /api/v1/destinations/search?q=pantai` mengembalikan data.
 
-**Belum:** dijalankan di Windows dan PostgreSQL 17/18 yang dipakai tim. Tempel hasil `npm test` dan `curl.exe` dari komputer sendiri di deskripsi PR.
+**Belum:** PostgreSQL 17 dan data dalam jumlah besar.
 
 ## Keterbatasan
 

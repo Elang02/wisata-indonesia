@@ -1,6 +1,6 @@
 ## Revisi Squad 1 · Issue #16 (Sprint 4) — integrasi pencarian + paket, ketergantungan Squad 3, dan contoh data uji
 
-Melengkapi dua komentar sebelumnya. Disusun Roro.
+Melengkapi dua komentar sebelumnya. Disusun Roro. Dikerjakan di #91.
 
 ### 1. Integrasi pencarian + paket kini punya kode
 Sebelumnya Sprint 4 hanya berisi notebook dan JSON contoh. Sekarang ada endpoint `GET /api/v1/destinations/search` (`Squad-1/sprint-4/integrasi/`):
@@ -9,7 +9,7 @@ Sebelumnya Sprint 4 hanya berisi notebook dan JSON contoh. Sekarang ada endpoint
 - Aturan skor Fase 3 dijalankan di kode, ambang 0,5 dibaca dari `docs/aturan_skor.json`: **PRIORITAS** tampil di atas dengan paket; **TIDAK_DITONJOLKAN** di bawah, paket disembunyikan tetapi `jumlah_paket` tetap diberikan.
 - Tambahan keputusan implementasi: destinasi tanpa skor = `BELUM_DINILAI`, tampil setelah PRIORITAS dengan paket.
 - Parameter: `q`, `page`, `limit` (maks 50), `only_with_packages`.
-- **27 tes lulus** (22 unit, 5 integrasi terhadap PostgreSQL + PostGIS), cakupan baris 96%. Contoh respons nyata: `docs/contoh_respons_api_pencarian.json`.
+- **27 tes lulus** (22 unit, 5 integrasi terhadap PostgreSQL + PostGIS), cakupan baris 96%. Diuji di Linux (PostgreSQL 16 + PostGIS 3.4) dan di Windows (PostgreSQL 18 + PostGIS 3.7). Contoh respons nyata: `docs/contoh_respons_api_pencarian.json`.
 
 Yang belum ada: alur pemesanan dan tampilan di `apps/web-portal` (di luar cakupan Squad 1; respons sudah memberi `package_id` dan harga dasar).
 
