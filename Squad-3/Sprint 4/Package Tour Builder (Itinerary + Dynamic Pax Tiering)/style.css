@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap');
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+
+.card-select {
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 16px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+.card-select:hover { border-color: #99f6e4; }
+.card-select.active {
+  border-color: #0d9488;
+  background-color: #f0fdfa;
+}
+
+
+.btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-teal {
+  background-color: #0d9488;
+  color: white;
+}
+.btn-outline {
+  background-color: #f1f5f9;
+  color: #334155;
+}
+
+
+.input-text {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-top: 4px;
+}
