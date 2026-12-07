@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id" data-type="software">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Simulasi Konfirmasi Tiket · NusantaraGo</title>
+    <meta name="description" content="Simulasi konfirmasi booking paket tur dan pemotongan kuota tiket destinasi.">
+    <meta name="page-type" content="software">
+    <meta name="site-kind" content="software">
+    <meta name="theme-color" content="#f5f7f4">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Kembali ke portal mitra">
+        <span class="brand-mark">N</span>
+        <span>NusantaraGo <span class="brand-sub">Checkout demo</span></span>
+      </a>
+      <a class="back-link" href="/">Lihat portal pengelola →</a>
+    </header>
+
+    <main class="page checkout-page" id="main">
+      <a class="back-inline" href="/">← Kembali ke portal mitra</a>
+      <div class="eyebrow">SIMULASI · SISI PEMBELI</div>
+      <h1>Konfirmasi booking paket tur</h1>
+      <p class="lede">Saat paket tur dibayar, sistem mengecek sisa kuota lalu memotong kuota tiket destinasi yang termasuk di paket.</p>
+
+      <section class="checkout-explainer">
+        <div class="checkout-step"><span>1</span><div><strong>Terima &amp; cek kuota</strong><p>Sistem membaca tanggal dan jumlah peserta paket, lalu memeriksa sisa kuota tiket.</p></div></div>
+        <div class="checkout-step"><span>2</span><div><strong>Potong kuota &amp; konfirmasi</strong><p>Item tiket dicatat di booking sehingga kuota harian langsung terpotong.</p></div></div>
+        <div class="checkout-step"><span>3</span><div><strong>Pengelola menerima konfirmasi</strong><p>Reservasi rombongan langsung tampil di portal pengelola destinasi.</p></div></div>
+      </section>
+
+      <div id="checkout-notice" class="notice" role="status" hidden></div>
+      <section class="checkout-bookings" aria-label="Booking contoh">
+        <article class="checkout-card">
+          <div>
+            <span class="booking-code">NG-2026-0001 · BOOK-001</span>
+            <h2>Wisata Bromo 2 Hari</h2>
+            <p>12 peserta · 20 Desember 2026 · 12 tiket Kawah Bromo</p>
+          </div>
+          <div class="checkout-actions">
+            <button class="button button-dark" data-action="confirm" data-booking="BOOK-001">Simulasikan pembayaran sukses</button>
+          </div>
+        </article>
+
+        <article class="checkout-card">
+          <div>
+            <span class="booking-code">NG-2026-0002 · BOOK-002</span>
+            <h2>Wisata Bromo 2 Hari</h2>
+            <p>4 peserta · 20 Desember 2026 · contoh pembayaran gagal / batal</p>
+          </div>
+          <div class="checkout-actions">
+            <button class="button button-danger" data-action="cancel" data-booking="BOOK-002">Simulasikan pembayaran gagal</button>
+          </div>
+        </article>
+      </section>
+      <footer class="page-footer">Tombol di halaman ini menyimulasikan konfirmasi booking paket tur dan pembatalan lokal.</footer>
+    </main>
+    <script src="/checkout.js" defer></script>
+  </body>
+</html>
