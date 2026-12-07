@@ -6,7 +6,8 @@ Penulis: Linda Wati Purba · Squad 1 (Direktori Wisata, GIS & Crowdsourcing)
 ## Tujuan
 
 Membangun model k-NN yang menilai kelayakan sebuah destinasi untuk direkomendasikan di kolom pencarian
-(fitur: rating × kunjungan × harga), lalu mengevaluasinya dengan confusion matrix, 4 metrik, dan perbandingan nilai k.
+(fitur: rating × kunjungan × harga; kunjungan diwakili `jumlah_ulasan` yang di-log karena data kunjungan per destinasi tidak ada,
+lihat `data/kamus_fitur.md`), lalu mengevaluasinya dengan confusion matrix, 4 metrik, dan perbandingan nilai k.
 Data latih/uji berasal dari Fase 1 (Roro) dan **tidak di-split ulang**.
 
 ## Yang dikerjakan (Fase 2)
@@ -50,7 +51,7 @@ Data latih/uji berasal dari Fase 1 (Roro) dan **tidak di-split ulang**.
 | `docs/evaluasi.md`                         | Ringkasan evaluasi                          |
 | `docs/confusion_matrix_semua_k.png`        | Confusion matrix k = 1, 3, 9, 15            |
 | `docs/kurva_overfitting.png`               | Akurasi latih vs validasi silang terhadap k |
-| `data/skor_semua.csv`                      | Skor kelayakan 195 destinasi (untuk Fase 3) |
+| `data/skor_semua.csv`                      | Skor kelayakan 195 destinasi (Fase 3 dan 4) |
 
 ## Cara mengulang
 
@@ -59,4 +60,7 @@ Buka notebook di Google Colab, pilih _Runtime > Run all_, lalu unggah `train.csv
 
 ## Berikutnya
 
-**Fase 3 (Roro):** mengubah skor menjadi aturan tampilan pencarian dan contoh hasil pencarian dengan paket wisata.
+**Fase 3 (Roro):** mengubah skor menjadi aturan tampilan pencarian dan contoh hasil pencarian (dari data latih dan data uji).
+
+**Fase 4 (Roro):** kode pencarian destinasi yang menggabungkan paket wisata (Squad 3) dan skor ini, di `integrasi/`.
+`skor_semua.csv` dimuat ke tabel `destination_rekomendasi` lewat `npm run muat-skor`; ambang tampilan dibaca dari `docs/aturan_skor.json`.
