@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id" data-type="software">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reservasi Tiket Rombongan · NusantaraGo</title>
+    <meta name="description" content="Lihat konfirmasi reservasi tiket rombongan untuk destinasi yang Anda kelola.">
+    <meta name="page-type" content="software">
+    <meta name="site-kind" content="software">
+    <meta name="theme-color" content="#f5f7f4">
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Lewati ke daftar reservasi</a>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="NusantaraGo Partner">
+        <span class="brand-mark">N</span>
+        <span>NusantaraGo <span class="brand-sub">Partner</span></span>
+      </a>
+      <div class="account"><span class="avatar">PB</span><span>Pengelola Bromo</span></div>
+    </header>
+
+    <main class="page" id="main">
+      <div class="eyebrow">PORTAL MITRA · TIKET</div>
+      <div class="page-heading">
+        <div>
+          <h1>Reservasi rombongan</h1>
+          <p class="lede">Konfirmasi tiket dari paket tur yang sudah dibayar.</p>
+        </div>
+        <button class="button button-quiet" id="refresh-button" type="button">Muat ulang</button>
+      </div>
+
+      <section class="summary" aria-label="Ringkasan reservasi">
+        <div class="summary-copy">
+          <span class="summary-label">Reservasi terkonfirmasi</span>
+          <span class="summary-value" id="reservation-count">—</span>
+          <span class="summary-note">Booking lunas untuk destinasi Anda</span>
+        </div>
+        <div class="summary-icon" aria-hidden="true">✓</div>
+      </section>
+
+      <section class="reservations-section">
+        <div class="section-heading">
+          <div>
+            <h2>Daftar reservasi</h2>
+            <p>Rincian tiket masuk yang perlu disiapkan.</p>
+          </div>
+          <span class="live-label"><span class="live-dot"></span>Data terbaru</span>
+        </div>
+        <div id="notice" class="notice" role="status" hidden></div>
+        <div id="reservation-list" class="reservation-list" aria-live="polite">
+          <div class="loading">Memuat reservasi…</div>
+        </div>
+      </section>
+
+      <footer class="page-footer">
+        Demo Sprint 4 Squad 2 · Data contoh akan kembali seperti semula saat server dimulai ulang.
+        <a href="/checkout">Buka simulasi checkout pembeli</a>
+      </footer>
+    </main>
+    <script src="/app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,97 @@
+openapi: 3.1.0
+info:
+  title: NusantaraGo Ticket Reservation API (Sprint 4)
+  version: 1.0.0
+  description: API konfirmasi kuota tiket rombongan paket tur, cek sisa kuota, dan daftar reservasi mitra (Issue #17).
+servers:
+  - url: http://localhost:3100/api/v1
+paths:
+  /health:
+    get:
+      summary: Cek API dan koneksi PostgreSQL
+      responses:
+        '200':
+          description: Database merespons
+        '503':
+          description: PostgreSQL tidak tersedia
+  /bookings/{bookingId}/confirm-tickets:
+    post:
+      summary: Terima konfirmasi booking paket tur, cek kuota, dan potong kuota tiket
+      parameters:
+        - $ref: '#/components/parameters/bookingId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [items]
+              properties:
+                payment_ref:
+                  type: string
+                items:
+                  type: array
+                  minItems: 1
+                  maxItems: 20
+                  items:
+                    $ref: '#/components/schemas/ConfirmTicketLine'
+      responses:
+        '200':
+          description: Tiket berhasil dikonfirmasi atau sudah confirmed (idempoten)
+        '400':
+          description: Payload tidak valid atau tiket tidak sesuai itinerary paket
+        '404':
+          description: Booking tidak ditemukan
+        '409':
+          description: Kuota tidak cukup atau status booking tidak dapat dikonfirmasi
+  /partners/{partnerId}/ticket-reservations:
+    get:
+      summary: Daftar reservasi tiket untuk destinasi yang dikelola mitra
+      parameters:
+        - name: partnerId
+          in: path
+          required: true
+          schema: { type: string, format: uuid }
+        - name: from
+          in: query
+          schema: { type: string, format: date }
+        - name: to
+          in: query
+          schema: { type: string, format: date }
+      responses:
+        '200':
+          description: Daftar reservasi paid/confirmed milik destinasi mitra
+        '400':
+          description: Parameter partnerId atau tanggal tidak valid
+  /tickets/{ticketId}/availability:
+    get:
+      summary: Hitung kuota harian, jumlah terjual, dan sisa kuota
+      parameters:
+        - name: ticketId
+          in: path
+          required: true
+          schema: { type: string, format: uuid }
+        - name: visit_date
+          in: query
+          required: true
+          schema: { type: string, format: date }
+      responses:
+        '200':
+          description: Snapshot ketersediaan kuota tiket
+        '404':
+          description: Jenis tiket tidak ditemukan
+components:
+  parameters:
+    bookingId:
+      name: bookingId
+      in: path
+      required: true
+      schema: { type: string, format: uuid }
+  schemas:
+    ConfirmTicketLine:
+      type: object
+      required: [ticket_id, visit_date, quantity]
+      properties:
+        ticket_id: { type: string, format: uuid }
+        visit_date: { type: string, format: date }
+        quantity: { type: integer, minimum: 1, maximum: 500 }
