@@ -1,0 +1,31 @@
+{
+  "model_terpilih": "Random Forest (n_estimators=100, max_depth=6, class_weight=balanced)",
+  "issue_ref": "#20 Payment gateway (Midtrans/Xendit) & escrow ledger",
+  "endpoint_integrasi": "/api/v1/payments/webhook",
+  "aturan_ambang": [
+    {
+      "id": "R1",
+      "zona": "AUTO_APPROVE",
+      "kondisi_skor": "< 0.35",
+      "status_escrow": "held",
+      "tindakan": "Transaksi disetujui otomatis, dana masuk escrow_ledgers (status: held), e-tiket QR HMAC diterbitkan.",
+      "bukti_data_uji": "n=67, aktual sah=64 (95.5%), aktual fraud=3 (4.5%)"
+    },
+    {
+      "id": "R2",
+      "zona": "MANUAL_REVIEW",
+      "kondisi_skor": "0.35 <= skor < 0.70",
+      "status_escrow": "held_review",
+      "tindakan": "Tahan pencairan & penerbitan tiket, kirim ke antrean review manual tim Risk/Admin maksimal 15 menit.",
+      "bukti_data_uji": "n=7, aktual fraud=4 (57.1%), aktual sah=3"
+    },
+    {
+      "id": "R3",
+      "zona": "AUTO_REJECT",
+      "kondisi_skor": ">= 0.70",
+      "status_escrow": "blocked",
+      "tindakan": "Tolak/batalkan transaksi, flag akun & perangkat, cegah pencairan escrow dan picu alert keamanan.",
+      "bukti_data_uji": "n=16, aktual fraud=14 (87.5%), aktual sah=2"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+konfigurasi,akurasi_latih,akurasi_cv5,f1_cv5,akurasi_uji,presisi_uji,recall_uji,f1_uji,roc_auc_uji,TN,FP,FN,TP
+"Logistic Regression (C=1.0, balanced)",0.9429,0.9286,0.8605,0.9,0.75,0.8571,0.8,0.9331,63,6,3,18
+"Random Forest (n=100, depth=6, balanced)",0.9905,0.9429,0.8764,0.9333,0.8571,0.8571,0.8571,0.9148,66,3,3,18
+"k-NN (k=5, distance, scaled)",1.0,0.9333,0.8568,0.9333,0.9412,0.7619,0.8421,0.9244,68,1,5,16
