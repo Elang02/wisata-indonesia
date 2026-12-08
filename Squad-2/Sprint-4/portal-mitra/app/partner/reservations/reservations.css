@@ -1,0 +1,17 @@
+.res-list { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 12px; }
+.res-card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; box-shadow: var(--shadow); }
+.res-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.res-code { font-size: 16px; }
+.res-package { font-weight: 600; margin-top: 2px; }
+.res-pills { display: flex; gap: 6px; flex-wrap: wrap; align-items: flex-start; }
+.res-pill { display: inline-flex; padding: 5px 10px; border-radius: 30px; font-size: 12px; font-weight: 700; background: #edf2f0; color: #6c817b; }
+.res-pill.ok { background: #e8f5ef; color: #16845d; }
+.res-pill.warn { background: var(--amber-soft); color: var(--amber); }
+.res-pill.bad { background: var(--red-soft); color: var(--red); }
+.res-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px 16px; margin: 14px 0 0; padding-top: 14px; border-top: 1px solid var(--line); }
+.res-grid dt { font-size: 12px; color: var(--muted); }
+.res-grid dd { margin: 2px 0 0; font-weight: 600; overflow-wrap: anywhere; }
+.res-state { margin-top: 18px; }
+.res-skel { height: 130px; margin-top: 12px; border-radius: 12px; background: linear-gradient(90deg, var(--line), var(--surface), var(--line)); background-size: 200% 100%; animation: res-shimmer 1.2s linear infinite; }
+@keyframes res-shimmer { to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { .res-skel { animation: none; } }
