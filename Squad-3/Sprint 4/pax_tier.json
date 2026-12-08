@@ -1,0 +1,7 @@
+[
+  { "min_pax": 1,  "max_pax": 2,  "discount_pct": 0 },
+  { "min_pax": 3,  "max_pax": 5,  "discount_pct": 5 },
+  { "min_pax": 6,  "max_pax": 10, "discount_pct": 10 },
+  { "min_pax": 11, "max_pax": 20, "discount_pct": 15 },
+  { "min_pax": 21, "max_pax": 40, "discount_pct": 20 }
+]
